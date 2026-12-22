@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ta-u3-b-1",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q1",
+    "difficulty": "hard",
+    "question": "$4x^4 - 24x^3 + 76x^2 + ax + b$ ஒரு முழு வர்க்கம் எனில், $a$ மற்றும் $b$-யின் மதிப்பு",
+    "options": [
+      "$-120, 100$",
+      "$100, 120$",
+      "$10, 12$",
+      "$12, 10$"
+    ],
+    "correctIndex": 0,
+    "formula": "$(2x^2 - 6x + 10)^2$",
+    "explanation": "$(2x^2 - 6x + 10)^2 = 4x^4 - 24x^3 + 76x^2 - 120x + 100$. எனவே $a = -120, b = 100$."
+  },
+  {
+    "id": "ta-u3-b-2",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q2",
+    "difficulty": "easy",
+    "question": "$(2x - 1)^2 = 9$-யின் தீர்வு",
+    "options": [
+      "$-1, 2$",
+      "$-1$",
+      "$2$",
+      "இதில் எதுவும் இல்லை"
+    ],
+    "correctIndex": 0,
+    "formula": "$u^2 = 9 \\implies u = \\pm 3$",
+    "explanation": "$2x - 1 = \\pm 3 \\implies x = 2$ அல்லது $x = -1$. எனவே தீர்வு $-1, 2$."
+  },
+  {
+    "id": "ta-u3-b-3",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q3",
+    "difficulty": "easy",
+    "question": "ஒரு நேரிய பல்லுறுப்புக் கோவையின் வரைபடம் ஒரு",
+    "options": [
+      "பரவளையம்",
+      "அதிபரவளையம்",
+      "வட்டம்",
+      "நேர்கோடு"
+    ],
+    "correctIndex": 3,
+    "formula": "$y = ax + b$",
+    "explanation": "ஒரு நேரிய பல்லுறுப்புக் கோவையின் வரைபடம் எப்போதும் ஒரு நேர்கோடு ஆகும்."
+  },
+  {
+    "id": "ta-u3-b-4",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q4",
+    "difficulty": "hard",
+    "question": "$q^2 x^2 + p^2 x + r^2 = 0$ என்ற சமன்பாட்டின் மூலங்களின் வர்க்கங்கள், $qx^2 + px + r = 0$ என்ற சமன்பாட்டின் மூலங்கள் எனில், $q, p, r$ என்பன",
+    "options": [
+      "கூட்டுத் தொடர்வரிசை மற்றும் பெருக்குத் தொடர்வரிசை இரண்டிலும் உள்ளன",
+      "ஒரு கூட்டுத் தொடர்வரிசையில் உள்ளன",
+      "ஒரு பெருக்குத் தொடர்வரிசையில் உள்ளன",
+      "இதில் எதுவும் இல்லை"
+    ],
+    "correctIndex": 2,
+    "formula": "$p^2 = qr \\implies$ பெருக்குத் தொடர்வரிசை",
+    "explanation": "$(\\alpha + \\beta)^2 - 2\\alpha\\beta = \\alpha^2 + \\beta^2 \\implies \\frac{p^2}{q^2} - \\frac{2r}{q} = -\\frac{p^2}{q^2} \\implies p^2 = qr$. எனவே $q, p, r$ பெருக்குத் தொடர்வரிசையில் உள்ளன."
+  },
+  {
+    "id": "ta-u3-b-5",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q5",
+    "difficulty": "easy",
+    "question": "$\\frac{3y - 3}{y} \\div \\frac{7y - 7}{3y^2}$ என்பது",
+    "options": [
+      "$\\frac{9y^3}{(21y - 21)}$",
+      "$\\frac{9y}{7}$",
+      "$\\frac{21y^2 - 42y + 21}{3y^3}$",
+      "$\\frac{7(y^2 - 2y + 1)}{y^2}$"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\frac{A}{B} \\div \\frac{C}{D} = \\frac{A}{B} \\times \\frac{D}{C}$",
+    "explanation": "$\\frac{3(y - 1)}{y} \\times \\frac{3y^2}{7(y - 1)} = \\frac{9y}{7}$."
+  },
+  {
+    "id": "ta-u3-b-6",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q6",
+    "difficulty": "easy",
+    "question": "$x^2 - 2x - 24$ மற்றும் $x^2 - kx - 6$-யின் மீ.பொ.வ. $(x - 6)$ எனில், $k$-யின் மதிப்பு",
+    "options": [
+      "$8$",
+      "$6$",
+      "$5$",
+      "$3$"
+    ],
+    "correctIndex": 2,
+    "formula": "$(x - 6)$ காரணி எனில் $p(6) = 0$",
+    "explanation": "$6^2 - 6k - 6 = 0 \\implies 6k = 30 \\implies k = 5$."
+  },
+  {
+    "id": "ta-u3-b-7",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q7",
+    "difficulty": "easy",
+    "question": "மூன்று மாறிகளில் அமைந்த மூன்று நேரிய சமன்பாடுகளின் தொகுப்பிற்கு தீர்வுகள் இல்லையெனில், அத்தொகுப்பில் உள்ள தளங்கள்",
+    "options": [
+      "ஒரே ஒரு புள்ளியில் வெட்டுகின்றன",
+      "ஒன்றையொன்று வெட்டாது.",
+      "ஒரே ஒரு கோட்டில் வெட்டுகின்றன",
+      "ஒன்றின் மீது ஒன்று பொருந்தும்"
+    ],
+    "correctIndex": 1,
+    "formula": "தீர்வு இல்லாத தொகுப்பு $\\implies$ பொது வெட்டுப்புள்ளி இல்லை",
+    "explanation": "தீர்வுகள் இல்லையெனில், மூன்று தளங்களும் பொதுவாக ஒன்றையொன்று வெட்டாது."
+  },
+  {
+    "id": "ta-u3-b-8",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q8",
+    "difficulty": "medium",
+    "question": "$+y - 3x = -6$, $-7y + 7z = 7$, $3z = 9$ என்ற தொகுப்பின் தீர்வு",
+    "options": [
+      "$x = -1, y = 2, z = 3$",
+      "$x = 1, y = 2, z = 3$",
+      "$x = 1, y = -2, z = -3$",
+      "$x = -1, y = -2, z = 3$"
+    ],
+    "correctIndex": 1,
+    "formula": "$3z = 9$ மற்றும் $-7y + 7z = 7$ மூலம் பிரதியிடல்",
+    "explanation": "$3z = 9 \\implies z = 3$; $-7y + 21 = 7 \\implies y = 2$; மேலும் முதல் சமன்பாட்டில் ($x + y - 3z = -6$, அச்சுப்பிழையாக $-3x$ என உள்ளது) $x = 1$. எனவே $x=1, y=2, z=3$."
+  },
+  {
+    "id": "ta-u3-b-9",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q9",
+    "difficulty": "hard",
+    "question": "$A = \\pmatrix{1 & 2 & 3 \\\\ 3 & 2 & 1}$, $B = \\pmatrix{1 & 0 \\\\ 2 & -1 \\\\ 0 & 2}$ மற்றும் $C = \\pmatrix{0 & 1 \\\\ -2 & 5}$ எனில், பின்வருவனவற்றுள் எவை சரி? (i) $AB + C = \\pmatrix{5 & 5 \\\\ 5 & 5}$ (ii) $BC = \\pmatrix{0 & 1 \\\\ 2 & -3 \\\\ -4 & 10}$ (iii) $BA + C = \\pmatrix{2 & 5 \\\\ 3 & 0}$ (iv) $(AB)C = \\pmatrix{-8 & 20 \\\\ -8 & 13}$",
+    "options": [
+      "(i) மற்றும் (ii) மட்டும்",
+      "(ii) மற்றும் (iii) மட்டும்",
+      "(iii) மற்றும் (iv) மட்டும்",
+      "அனைத்தும்"
+    ],
+    "correctIndex": 0,
+    "formula": "அணி பெருக்கல் $(AB)_{ij} = \\sum_k A_{ik}B_{kj}$",
+    "explanation": "$AB = \\pmatrix{5 & 4 \\\\ 7 & 0} \\implies AB + C = \\pmatrix{5 & 5 \\\\ 5 & 5}$ மற்றும் $BC = \\pmatrix{0 & 1 \\\\ 2 & -3 \\\\ -4 & 10}$ சரி. எனவே (i) மற்றும் (ii) மட்டும்."
+  },
+  {
+    "id": "ta-u3-b-10",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q10",
+    "difficulty": "medium",
+    "question": "$A = \\pmatrix{1 & 2 \\\\ 3 & 4 \\\\ 5 & 6}$ மற்றும் $B = \\pmatrix{1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9}$ ஆகிய அணிகளைக் கொண்டு எவ்வகை அணிகளைக் கணக்கிட முடியும்? (i) $A^2$ (ii) $B^2$ (iii) $AB$ (iv) $BA$",
+    "options": [
+      "(i), (ii) மட்டும்",
+      "(ii), (iv) மட்டும்",
+      "(ii), (iii) மட்டும்",
+      "அனைத்தும்"
+    ],
+    "correctIndex": 1,
+    "formula": "$M_{m \\times n} N_{p \\times q}$ பெருக்கல் $n = p$ எனில் மட்டுமே சாத்தியம்",
+    "explanation": "$A$ ($3\\times 2$) மற்றும் $B$ ($3\\times 3$) என்பதால் $B^2$ ($3\\times 3$) மற்றும் $BA$ ($3\\times 3 \\cdot 3\\times 2$) மட்டுமே கணக்கிட முடியும். எனவே (ii), (iv) மட்டும்."
+  },
+  {
+    "id": "ta-u3-b-11",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q11",
+    "difficulty": "medium",
+    "question": "$2X + \\pmatrix{1 & 3 \\\\ 5 & 7} = \\pmatrix{5 & 7 \\\\ 9 & 5}$ எனில், $X$ என்ற அணியைக் காண்க",
+    "options": [
+      "$\\pmatrix{2 & 1 \\\\ 2 & 2}$",
+      "$\\pmatrix{1 & 2 \\\\ 2 & 2}$",
+      "$\\pmatrix{-2 & -2 \\\\ 2 & -1}$",
+      "$\\pmatrix{2 & 2 \\\\ 2 & -1}$"
+    ],
+    "correctIndex": 3,
+    "formula": "$X = \\frac{1}{2}(B - A)$",
+    "explanation": "$2X = \\pmatrix{4 & 4 \\\\ 4 & -2} \\implies X = \\pmatrix{2 & 2 \\\\ 2 & -1}$."
+  },
+  {
+    "id": "ta-u3-b-12",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q12",
+    "difficulty": "medium",
+    "question": "$\\frac{256 x^8 y^4 z^{10}}{25 x^6 y^6 z^6}$-ன் வர்க்கமூலம்",
+    "options": [
+      "$\\frac{16}{5}\\left|\\frac{x^2 z^4}{y^2}\\right|$",
+      "$\\frac{16}{5}\\left|\\frac{x z^2}{y}\\right|$",
+      "$\\frac{16}{5}\\left|\\frac{y^2}{x^2 z^4}\\right|$",
+      "$\\frac{16}{5}\\left|\\frac{y}{x z^2}\\right|$"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\sqrt{a^{2m}} = |a^m|$",
+    "explanation": "சுருக்கினால் $\\frac{256}{25} \\cdot \\frac{x^2 z^4}{y^2}$ கிடைக்கும்; இதன் வர்க்கமூலம் $\\frac{16}{5}\\left|\\frac{x z^2}{y}\\right|$."
+  },
+  {
+    "id": "ta-u3-b-13",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q13",
+    "difficulty": "medium",
+    "question": "$x^4 + 64$-ஐ முழு வர்க்கமாக மாற்ற அதனுடன் பின்வருவனவற்றுள் எதைக் கூட்ட வேண்டும்?",
+    "options": [
+      "$4x^2$",
+      "$8x^2$",
+      "$-8x^2$",
+      "$16x^2$"
+    ],
+    "correctIndex": 3,
+    "formula": "$(a + b)^2 = a^2 + 2ab + b^2$",
+    "explanation": "$(x^2)^2 + 8^2$-உடன் $2(x^2)(8) = 16x^2$ கூட்டினால் $(x^2 + 8)^2$ என்ற முழு வர்க்கமாகும்."
+  },
+  {
+    "id": "ta-u3-b-14",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q14",
+    "difficulty": "easy",
+    "question": "கீழ்க்கண்டவற்றுள் எது $y^2 + \\frac{1}{y^2}$-க்கு சமம் இல்லை.",
+    "options": [
+      "$\\left[y - \\frac{1}{y}\\right]^2 + 2$",
+      "$\\left[y + \\frac{1}{y}\\right]^2 - 2$",
+      "$\\left[y + \\frac{1}{y}\\right]^2$",
+      "$\\frac{y^4 + 1}{y^2}$"
+    ],
+    "correctIndex": 2,
+    "formula": "$(a + b)^2 = a^2 + 2ab + b^2$",
+    "explanation": "$\\left[y + \\frac{1}{y}\\right]^2 = y^2 + \\frac{1}{y^2} + 2 \\ne y^2 + \\frac{1}{y^2}$."
+  },
+  {
+    "id": "ta-u3-b-15",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q15",
+    "difficulty": "medium",
+    "question": "$\\frac{x}{x^2 - 25} - \\frac{8}{x^2 + 6x + 5}$-ன் சுருங்கிய வடிவம்",
+    "options": [
+      "$\\frac{x^2 - 7x + 40}{(x - 5)(x + 5)}$",
+      "$\\frac{x^2 + 7x + 40}{(x - 5)(x + 5)(x + 1)}$",
+      "$\\frac{x^2 + 10}{(x^2 - 25)(x + 1)}$",
+      "$\\frac{x^2 - 7x + 40}{(x^2 - 25)(x + 1)}$"
+    ],
+    "correctIndex": 3,
+    "formula": "$x^2 - 25 = (x-5)(x+5)$",
+    "explanation": "மீ.பொ.ம $= (x^2-25)(x+1)$. தொகுதி $= x(x+1) - 8(x-5) = x^2 - 7x + 40$."
+  },
+  {
+    "id": "ta-u3-b-16",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q16",
+    "difficulty": "easy",
+    "question": "$A$ என்ற அணியின் வரிசை $2 \\times 3$, $B$ என்ற அணியின் வரிசை $3 \\times 4$ எனில், $AB$ என்ற அணியின் நிரல்களின் எண்ணிக்கை",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$4$"
+    ],
+    "correctIndex": 3,
+    "formula": "$(2 \\times 3) \\times (3 \\times 4) = (2 \\times 4)$",
+    "explanation": "$AB$-ன் வரிசை $2 \\times 4$ என்பதால் நிரல்களின் எண்ணிக்கை $4$."
+  },
+  {
+    "id": "ta-u3-b-17",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q17",
+    "difficulty": "easy",
+    "question": "கொடுக்கப்பட்ட அணி $A = \\pmatrix{1 & 3 & 5 & 7 \\\\ 2 & 4 & 6 & 8 \\\\ 9 & 11 & 13 & 15}$-க்கான நிரை நிரல் மாற்று அணியின் வரிசை",
+    "options": [
+      "$2 \\times 3$",
+      "$3 \\times 4$",
+      "$4 \\times 3$",
+      "$3 \\times 2$"
+    ],
+    "correctIndex": 2,
+    "formula": "$(m \\times n)^T = (n \\times m)$",
+    "explanation": "$A$-ன் வரிசை $3 \\times 4$ என்பதால் அதன் நிரை நிரல் மாற்று அணியின் வரிசை $4 \\times 3$."
+  },
+  {
+    "id": "ta-u3-b-18",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q18",
+    "difficulty": "easy",
+    "question": "ஒரு நிரல் அணியின், நிரை நிரல் மாற்று அணி",
+    "options": [
+      "நிரல் அணி",
+      "நிரை அணி",
+      "அலகு அணி",
+      "மூலைவிட்ட அணி"
+    ],
+    "correctIndex": 1,
+    "formula": "$(m \\times 1)^T = (1 \\times m)$",
+    "explanation": "ஒரு நிரல் அணியின் நிரை நிரல் மாற்று அணி ஒரு நிரை அணி ஆகும்."
+  },
+  {
+    "id": "ta-u3-b-19",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q19",
+    "difficulty": "easy",
+    "question": "நிரல்கள் மற்றும் நிரைகள் சம எண்ணிக்கையில்லாத அணி",
+    "options": [
+      "செவ்வக அணி",
+      "சதுர அணி",
+      "மூலைவிட்ட அணி",
+      "அலகு அணி"
+    ],
+    "correctIndex": 0,
+    "formula": "$m \\ne n \\implies$ செவ்வக அணி",
+    "explanation": "நிரைகளும் நிரல்களும் சம எண்ணிக்கையில் இல்லாவிட்டால் அது செவ்வக அணி எனப்படும்."
+  },
+  {
+    "id": "ta-u3-b-20",
+    "unitId": 3,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q20",
+    "difficulty": "easy",
+    "question": "$x^2 + 4x + 4$ என்ற இருபடி பல்லுறுப்புக் கோவை $X$ அச்சோடு வெட்டும் புள்ளிகளின் எண்ணிக்கை",
+    "options": [
+      "$0$ அல்லது $1$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "correctIndex": 2,
+    "formula": "தன்மைக்காட்டி $\\Delta = b^2 - 4ac = 0$",
+    "explanation": "$x^2 + 4x + 4 = (x + 2)^2$, $\\Delta = 16 - 16 = 0$ என்பதால் $X$-அச்சை $1$ புள்ளியில் மட்டுமே தொடும்."
+  }
+]

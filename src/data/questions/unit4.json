@@ -1,0 +1,247 @@
+[
+  {
+    "id": "u4-b-1",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "If in triangles $ABC$ and $EDF$, $\\frac{AB}{DE} = \\frac{BC}{FD}$, then they will be similar, when",
+    "options": [
+      "$\\angle B = \\angle E$",
+      "$\\angle A = \\angle D$",
+      "$\\angle B = \\angle D$",
+      "$\\angle A = \\angle F$"
+    ],
+    "correctIndex": 2,
+    "formula": "SAS Similarity Criterion",
+    "explanation": "In $\\triangle ABC$, the angle included between $AB$ and $BC$ is $\\angle B$. In $\\triangle EDF$, the angle included between $DE$ and $FD$ is $\\angle D$. By SAS similarity, $\\angle B = \\angle D$."
+  },
+  {
+    "id": "u4-b-2",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "In $\\triangle LMN$, $\\angle L = 60^\\circ$, $\\angle M = 50^\\circ$. If $\\triangle LMN \\sim \\triangle PQR$ then the value of $\\angle R$ is",
+    "options": [
+      "$40^\\circ$",
+      "$70^\\circ$",
+      "$30^\\circ$",
+      "$110^\\circ$"
+    ],
+    "correctIndex": 1,
+    "formula": "Angle sum of triangle $= 180^\\circ$; $\\angle R = \\angle N$",
+    "explanation": "$\\angle N = 180^\\circ - (60^\\circ + 50^\\circ) = 70^\\circ$. Since $\\triangle LMN \\sim \\triangle PQR$, $\\angle R = \\angle N = 70^\\circ$."
+  },
+  {
+    "id": "u4-b-3",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "If $\\triangle ABC$ is an isosceles triangle with $\\angle C = 90^\\circ$ and $AC = 5\\text{ cm}$, then $AB$ is",
+    "options": [
+      "$2.5\\text{ cm}$",
+      "$5\\text{ cm}$",
+      "$10\\text{ cm}$",
+      "$5\\sqrt{2}\\text{ cm}$"
+    ],
+    "correctIndex": 3,
+    "formula": "$AB^2 = AC^2 + BC^2$",
+    "explanation": "Since $\\triangle ABC$ is isosceles with $\\angle C = 90^\\circ$, $BC = AC = 5\\text{ cm}$. By Pythagoras theorem, $AB = \\sqrt{5^2 + 5^2} = \\sqrt{50} = 5\\sqrt{2}\\text{ cm}$."
+  },
+  {
+    "id": "u4-b-4",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "diagramId": "u4-b-4",
+    "question": "In the given figure $ST \\parallel QR$, $PS = 2\\text{ cm}$ and $SQ = 3\\text{ cm}$. Then the ratio of the area of $\\triangle PQR$ to the area of $\\triangle PST$ is",
+    "options": [
+      "$25 : 4$",
+      "$25 : 7$",
+      "$25 : 11$",
+      "$25 : 13$"
+    ],
+    "correctIndex": 0,
+    "formula": "$\\frac{\\text{Area}(\\triangle PQR)}{\\text{Area}(\\triangle PST)} = \\left(\\frac{PQ}{PS}\\right)^2$",
+    "explanation": "$PQ = PS + SQ = 2 + 3 = 5\\text{ cm}$. Since $\\triangle PQR \\sim \\triangle PST$, the area ratio is $\\left(\\frac{5}{2}\\right)^2 = \\frac{25}{4} = 25 : 4$."
+  },
+  {
+    "id": "u4-b-5",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The perimeters of two similar triangles $\\triangle ABC$ and $\\triangle PQR$ are $36\\text{ cm}$ and $24\\text{ cm}$ respectively. If $PQ = 10\\text{ cm}$, then the length of $AB$ is",
+    "options": [
+      "$6\\frac{2}{3}\\text{ cm}$",
+      "$\\frac{10\\sqrt{6}}{3}\\text{ cm}$",
+      "$66\\frac{2}{3}\\text{ cm}$",
+      "$15\\text{ cm}$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\frac{\\text{Perimeter}(\\triangle ABC)}{\\text{Perimeter}(\\triangle PQR)} = \\frac{AB}{PQ}$",
+    "explanation": "$\\frac{36}{24} = \\frac{AB}{10} \\implies AB = \\frac{3}{2} \\times 10 = 15\\text{ cm}$."
+  },
+  {
+    "id": "u4-b-6",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "If in $\\triangle ABC$, $DE \\parallel BC$. $AB = 3.6\\text{ cm}$, $AC = 2.4\\text{ cm}$ and $AD = 2.1\\text{ cm}$ then the length of $AE$ is",
+    "options": [
+      "$1.4\\text{ cm}$",
+      "$1.8\\text{ cm}$",
+      "$1.2\\text{ cm}$",
+      "$1.05\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "formula": "Thales Theorem: $\\frac{AD}{AB} = \\frac{AE}{AC}$",
+    "explanation": "By Thales theorem, $\\frac{2.1}{3.6} = \\frac{AE}{2.4} \\implies AE = \\frac{2.1 \\times 2.4}{3.6} = 1.4\\text{ cm}$."
+  },
+  {
+    "id": "u4-b-7",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "In a $\\triangle ABC$, $AD$ is the bisector of $\\angle BAC$. If $AB = 8\\text{ cm}$, $BD = 6\\text{ cm}$ and $DC = 3\\text{ cm}$. The length of the side $AC$ is",
+    "options": [
+      "$6\\text{ cm}$",
+      "$4\\text{ cm}$",
+      "$3\\text{ cm}$",
+      "$8\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "formula": "Angle Bisector Theorem: $\\frac{AB}{AC} = \\frac{BD}{DC}$",
+    "explanation": "$\\frac{8}{AC} = \\frac{6}{3} = 2 \\implies AC = \\frac{8}{2} = 4\\text{ cm}$."
+  },
+  {
+    "id": "u4-b-8",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "diagramId": "u4-b-8",
+    "question": "In the adjacent figure $\\angle BAC = 90^\\circ$ and $AD \\perp BC$ then",
+    "options": [
+      "$BD \\cdot CD = BC^2$",
+      "$AB \\cdot AC = BC^2$",
+      "$BD \\cdot CD = AD^2$",
+      "$AB \\cdot AC = AD^2$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\triangle ABD \\sim \\triangle CAD \\implies \\frac{BD}{AD} = \\frac{AD}{CD}$",
+    "explanation": "Since $\\triangle ABD \\sim \\triangle CAD$, $\\frac{BD}{AD} = \\frac{AD}{CD}$, which gives $BD \\cdot CD = AD^2$."
+  },
+  {
+    "id": "u4-b-9",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "Two poles of heights $6\\text{ m}$ and $11\\text{ m}$ stand vertically on a plane ground. If the distance between their feet is $12\\text{ m}$, what is the distance between their tops?",
+    "options": [
+      "$13\\text{ m}$",
+      "$14\\text{ m}$",
+      "$15\\text{ m}$",
+      "$12.8\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "formula": "$d = \\sqrt{(\\Delta h)^2 + (\\text{base})^2}$",
+    "explanation": "Height difference $= 11 - 6 = 5\\text{ m}$, horizontal distance $= 12\\text{ m}$. Distance between tops $= \\sqrt{5^2 + 12^2} = \\sqrt{169} = 13\\text{ m}$."
+  },
+  {
+    "id": "u4-b-10",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "hard",
+    "diagramId": "u4-b-10",
+    "question": "In the given figure, $PR = 26\\text{ cm}$, $QR = 24\\text{ cm}$, $\\angle PAQ = 90^\\circ$, $PA = 6\\text{ cm}$ and $QA = 8\\text{ cm}$. Find $\\angle PQR$",
+    "options": [
+      "$80^\\circ$",
+      "$85^\\circ$",
+      "$75^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 3,
+    "formula": "Converse of Pythagoras Theorem",
+    "explanation": "In right $\\triangle PAQ$, $PQ = \\sqrt{6^2 + 8^2} = 10\\text{ cm}$. In $\\triangle PQR$, $PQ^2 + QR^2 = 10^2 + 24^2 = 100 + 576 = 676 = 26^2 = PR^2$. Hence $\\angle PQR = 90^\\circ$."
+  },
+  {
+    "id": "u4-b-11",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "A tangent is perpendicular to the radius at the",
+    "options": [
+      "centre",
+      "point of contact",
+      "infinity",
+      "chord"
+    ],
+    "correctIndex": 1,
+    "formula": "Tangent $\\perp$ Radius at the point of contact",
+    "explanation": "By the tangent-radius theorem, a tangent at any point of a circle is perpendicular to the radius through the point of contact."
+  },
+  {
+    "id": "u4-b-12",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "How many tangents can be drawn to the circle from an exterior point?",
+    "options": [
+      "one",
+      "two",
+      "infinite",
+      "zero"
+    ],
+    "correctIndex": 1,
+    "formula": "Tangents from an external point",
+    "explanation": "Exactly two tangents of equal length can be drawn to a circle from an exterior point."
+  },
+  {
+    "id": "u4-b-13",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The two tangents from an external point $P$ to a circle with centre at $O$ are $PA$ and $PB$. If $\\angle APB = 70^\\circ$ then the value of $\\angle AOB$ is",
+    "options": [
+      "$100^\\circ$",
+      "$110^\\circ$",
+      "$120^\\circ$",
+      "$130^\\circ$"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\angle APB + \\angle AOB = 180^\\circ$",
+    "explanation": "In quadrilateral $OAPB$, $\\angle OAP = \\angle OBP = 90^\\circ$. Therefore $\\angle AOB = 180^\\circ - 70^\\circ = 110^\\circ$."
+  },
+  {
+    "id": "u4-b-14",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "diagramId": "u4-b-14",
+    "question": "In figure $CP$ and $CQ$ are tangents to a circle with centre at $O$. $ARB$ is another tangent touching the circle at $R$. If $CP = 11\\text{ cm}$ and $BC = 7\\text{ cm}$, then the length of $BR$ is",
+    "options": [
+      "$6\\text{ cm}$",
+      "$5\\text{ cm}$",
+      "$8\\text{ cm}$",
+      "$4\\text{ cm}$"
+    ],
+    "correctIndex": 3,
+    "formula": "Tangents from an external point are equal",
+    "explanation": "$CQ = CP = 11\\text{ cm}$ and $BR = BQ$. Since $CQ = CB + BQ$, we get $11 = 7 + BR \\implies BR = 4\\text{ cm}$."
+  },
+  {
+    "id": "u4-b-15",
+    "unitId": 4,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "diagramId": "u4-b-15",
+    "question": "In figure if $PR$ is tangent to the circle at $P$ and $O$ is the centre of the circle, then $\\angle POQ$ is",
+    "options": [
+      "$120^\\circ$",
+      "$100^\\circ$",
+      "$110^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 0,
+    "formula": "$OP \\perp PR$ and $OP = OQ$",
+    "explanation": "Since $\\angle OPR = 90^\\circ$ and $\\angle RPQ = 60^\\circ$, $\\angle OPQ = 30^\\circ$. Because $OP = OQ$, $\\angle OQP = 30^\\circ$. Thus $\\angle POQ = 180^\\circ - (30^\\circ + 30^\\circ) = 120^\\circ$."
+  }
+]

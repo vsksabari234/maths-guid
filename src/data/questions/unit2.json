@@ -1,0 +1,242 @@
+[
+  {
+    "id": "u2-b-1",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "Euclid's division lemma states that for positive integers $a$ and $b$, there exist unique integers $q$ and $r$ such that $a = bq + r$, where $r$ must satisfy",
+    "options": [
+      "$1 < r < b$",
+      "$0 < r < b$",
+      "$0 \\le r < b$",
+      "$0 < r \\le b$"
+    ],
+    "correctIndex": 2,
+    "formula": "Euclid's Division Lemma: $a = bq + r, \\; 0 \\le r < b$",
+    "explanation": "By Euclid's division lemma, the remainder $r$ can be $0$ (when $b$ divides $a$) and must always be strictly less than the divisor $b$, so $0 \\le r < b$."
+  },
+  {
+    "id": "u2-b-2",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "Using Euclid's division lemma, if the cube of any positive integer is divided by $9$ then the possible remainders are",
+    "options": [
+      "$0, 1, 8$",
+      "$1, 4, 8$",
+      "$0, 1, 3$",
+      "$1, 3, 5$"
+    ],
+    "correctIndex": 0,
+    "formula": "$(3k+r)^3 \\pmod 9$",
+    "explanation": "Any positive integer is of the form $3k, 3k+1,$ or $3k+2$. Cubing them gives $(3k)^3 = 27k^3 \\equiv 0$, $(3k+1)^3 \\equiv 1$, and $(3k+2)^3 \\equiv 8 \\pmod 9$. Thus the remainders are $0, 1, 8$."
+  },
+  {
+    "id": "u2-b-3",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "If the HCF of $65$ and $117$ is expressible in the form of $65m - 117$, then the value of $m$ is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$1$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\text{HCF}(65, 117) = 13$",
+    "explanation": "$65 = 5 \\times 13$ and $117 = 9 \\times 13$, so $\\text{HCF}(65, 117) = 13$. Setting $65m - 117 = 13$ gives $65m = 130 \\implies m = 2$."
+  },
+  {
+    "id": "u2-b-4",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The sum of the exponents of the prime factors in the prime factorization of $1729$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "formula": "$1729 = 7^1 \\times 13^1 \\times 19^1$",
+    "explanation": "Factorizing $1729$: $1729 = 7 \\times 247 = 7 \\times 13 \\times 19$. Each prime factor has exponent $1$, so the sum is $1 + 1 + 1 = 3$."
+  },
+  {
+    "id": "u2-b-5",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The least number that is divisible by all the numbers from $1$ to $10$ (both inclusive) is",
+    "options": [
+      "$2025$",
+      "$5220$",
+      "$5025$",
+      "$2520$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\text{LCM}(1, 2, \\dots, 10)$",
+    "explanation": "Taking the highest powers of primes up to $10$: $2^3 \\times 3^2 \\times 5 \\times 7 = 8 \\times 9 \\times 5 \\times 7 = 2520$."
+  },
+  {
+    "id": "u2-b-6",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "$7^{4k} \\equiv \\text{_________} \\pmod{100}$",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 0,
+    "formula": "$7^4 = 2401 \\equiv 1 \\pmod{100}$",
+    "explanation": "Since $7^4 = 2401$ leaves remainder $1$ when divided by $100$, $(7^4)^k \\equiv 1^k = 1 \\pmod{100}$."
+  },
+  {
+    "id": "u2-b-7",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "Given $F_1 = 1$, $F_2 = 3$ and $F_n = F_{n-1} + F_{n-2}$ then $F_5$ is",
+    "options": [
+      "$3$",
+      "$5$",
+      "$8$",
+      "$11$"
+    ],
+    "correctIndex": 3,
+    "formula": "$F_n = F_{n-1} + F_{n-2}$",
+    "explanation": "$F_3 = F_2 + F_1 = 3 + 1 = 4$. $F_4 = 4 + 3 = 7$. $F_5 = 7 + 4 = 11$."
+  },
+  {
+    "id": "u2-b-8",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "The first term of an arithmetic progression is unity and the common difference is $4$. Which of the following will be a term of this A.P.",
+    "options": [
+      "$4551$",
+      "$10091$",
+      "$7881$",
+      "$13531$"
+    ],
+    "correctIndex": 2,
+    "formula": "$t_n = a + (n-1)d$",
+    "explanation": "Here $a = 1, d = 4$, so $t_n = 1 + 4(n-1)$, meaning $t_n - 1$ must be divisible by $4$. Testing $7881$: $7881 - 1 = 7880$, and $7880 \\div 4 = 1970$. None of the others leave remainder $1$ modulo $4$."
+  },
+  {
+    "id": "u2-b-9",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "If $6$ times of $6^{\\text{th}}$ term of an A.P. is equal to $7$ times the $7^{\\text{th}}$ term, then the $13^{\\text{th}}$ term of the A.P. is",
+    "options": [
+      "$0$",
+      "$6$",
+      "$7$",
+      "$13$"
+    ],
+    "correctIndex": 0,
+    "formula": "$t_n = a + (n-1)d$",
+    "explanation": "$6(a + 5d) = 7(a + 6d) \\implies 6a + 30d = 7a + 42d \\implies a + 12d = 0$. Since $t_{13} = a + 12d$, we get $t_{13} = 0$."
+  },
+  {
+    "id": "u2-b-10",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "An A.P. consists of $31$ terms. If its $16^{\\text{th}}$ term is $m$, then the sum of all the terms of this A.P. is",
+    "options": [
+      "$16m$",
+      "$62m$",
+      "$31m$",
+      "$\\frac{31}{2}m$"
+    ],
+    "correctIndex": 2,
+    "formula": "$S_n = \\frac{n}{2}[2a + (n-1)d]$",
+    "explanation": "$t_{16} = a + 15d = m$. The sum of $31$ terms is $S_{31} = \\frac{31}{2}(2a + 30d) = 31(a + 15d) = 31m$."
+  },
+  {
+    "id": "u2-b-11",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "In an A.P., the first term is $1$ and the common difference is $4$. How many terms of the A.P. must be taken for their sum to be equal to $120$?",
+    "options": [
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
+    "correctIndex": 2,
+    "formula": "$S_n = \\frac{n}{2}[2a + (n-1)d]$",
+    "explanation": "$\\frac{n}{2}[2(1) + (n-1)4] = 120 \\implies n(2n - 1) = 120 \\implies 2n^2 - n - 120 = 0 \\implies (n - 8)(2n + 15) = 0$. Since $n$ is a positive integer, $n = 8$."
+  },
+  {
+    "id": "u2-b-12",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "hard",
+    "question": "If $A = 2^{65}$ and $B = 2^{64} + 2^{63} + 2^{62} + \\dots + 2^0$ which of the following is true?",
+    "options": [
+      "$B$ is $2^{64}$ more than $A$",
+      "$A$ and $B$ are equal",
+      "$B$ is larger than $A$ by $1$",
+      "$A$ is larger than $B$ by $1$"
+    ],
+    "correctIndex": 3,
+    "formula": "G.P. sum: $S_n = \\frac{a(r^n - 1)}{r - 1}$",
+    "explanation": "$B$ is a G.P. with $a = 1, r = 2, n = 65$. So $B = \\frac{1(2^{65} - 1)}{2 - 1} = 2^{65} - 1 = A - 1$. Therefore $A$ is larger than $B$ by $1$."
+  },
+  {
+    "id": "u2-b-13",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The next term of the sequence $\\frac{3}{16}, \\frac{1}{8}, \\frac{1}{12}, \\frac{1}{18}, \\dots$ is",
+    "options": [
+      "$\\frac{1}{24}$",
+      "$\\frac{1}{27}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{81}$"
+    ],
+    "correctIndex": 1,
+    "formula": "Common ratio $r = \\frac{t_2}{t_1}$",
+    "explanation": "The common ratio is $r = \\frac{1/8}{3/16} = \\frac{2}{3}$. Thus the next term is $\\frac{1}{18} \\times \\frac{2}{3} = \\frac{1}{27}$."
+  },
+  {
+    "id": "u2-b-14",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "If the sequence $t_1, t_2, t_3, \\dots$ are in A.P. then the sequence $t_6, t_{12}, t_{18}, \\dots$ is",
+    "options": [
+      "a Geometric Progression",
+      "an Arithmetic Progression",
+      "neither an A.P. nor a G.P.",
+      "a constant sequence"
+    ],
+    "correctIndex": 1,
+    "formula": "Common difference between terms at equal step intervals is $6d$",
+    "explanation": "Since $t_{12} - t_6 = 6d$ and $t_{18} - t_{12} = 6d$, the difference between consecutive terms is constant ($6d$). So it is an Arithmetic Progression."
+  },
+  {
+    "id": "u2-b-15",
+    "unitId": 2,
+    "source": "Bookback",
+    "difficulty": "hard",
+    "question": "The value of $(1^3 + 2^3 + 3^3 + \\dots + 15^3) - (1 + 2 + 3 + \\dots + 15)$ is",
+    "options": [
+      "$14400$",
+      "$14200$",
+      "$14280$",
+      "$14520$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\sum_{k=1}^n k^3 = \\left[\\frac{n(n+1)}{2}\\right]^2$ and $\\sum_{k=1}^n k = \\frac{n(n+1)}{2}$",
+    "explanation": "For $n = 15$, $\\frac{15 \\times 16}{2} = 120$. Thus the expression equals $120^2 - 120 = 14400 - 120 = 14280$."
+  }
+]

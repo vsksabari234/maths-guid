@@ -1,0 +1,257 @@
+[
+  {
+    "id": "ta-u6-b-1",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q1",
+    "difficulty": "medium",
+    "question": "$\\sin\\theta + \\cos\\theta = a$ மற்றும் $\\sec\\theta + \\operatorname{cosec}\\theta = b$ எனில் $b(a^2 - 1)$-ன் மதிப்பு",
+    "options": [
+      "$0$",
+      "$2a$",
+      "$2ab$",
+      "$3a$"
+    ],
+    "correctIndex": 1,
+    "formula": "$a^2 - 1 = (\\sin\\theta + \\cos\\theta)^2 - 1 = 2\\sin\\theta\\cos\\theta$",
+    "explanation": "$b = \\frac{\\sin\\theta + \\cos\\theta}{\\sin\\theta\\cos\\theta} = \\frac{a}{\\sin\\theta\\cos\\theta}$. எனவே $b(a^2 - 1) = \\frac{a}{\\sin\\theta\\cos\\theta} \\cdot 2\\sin\\theta\\cos\\theta = 2a$."
+  },
+  {
+    "id": "ta-u6-b-2",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q2",
+    "difficulty": "medium",
+    "question": "$(\\sin\\alpha + \\operatorname{cosec}\\alpha)^2 + (\\cos\\alpha + \\sec\\alpha)^2 = k + \\tan^2\\alpha + \\cot^2\\alpha$ எனில் $k$-ன் மதிப்பு",
+    "options": [
+      "$3$",
+      "$5$",
+      "$7$",
+      "$9$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\operatorname{cosec}^2\\alpha = 1 + \\cot^2\\alpha, \\; \\sec^2\\alpha = 1 + \\tan^2\\alpha$",
+    "explanation": "விரிவுபடுத்த $\\sin^2\\alpha + \\cos^2\\alpha + 2 + 2 + (1+\\cot^2\\alpha) + (1+\\tan^2\\alpha) = 7 + \\tan^2\\alpha + \\cot^2\\alpha \\implies k = 7$."
+  },
+  {
+    "id": "ta-u6-b-3",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q3",
+    "difficulty": "medium",
+    "question": "$5x = \\sec\\theta$ மற்றும் $\\frac{5}{x} = \\tan\\theta$ எனில், $x^2 - \\frac{1}{x^2}$-ன் மதிப்பு",
+    "options": [
+      "$1$",
+      "$5$",
+      "$25$",
+      "$\\frac{1}{25}$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\sec^2\\theta - \\tan^2\\theta = 1$",
+    "explanation": "$25x^2 - \\frac{25}{x^2} = \\sec^2\\theta - \\tan^2\\theta = 1 \\implies x^2 - \\frac{1}{x^2} = \\frac{1}{25}$."
+  },
+  {
+    "id": "ta-u6-b-4",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q4",
+    "difficulty": "medium",
+    "question": "$\\sin\\theta = \\cos\\theta$ எனில், $2\\tan^2\\theta + \\sin\\theta - 1$-ன் மதிப்பு",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{-3}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{-2}{3}$"
+    ],
+    "correctIndex": 0,
+    "formula": "$\\sin\\theta = \\cos\\theta \\implies \\theta = 45^\\circ$",
+    "explanation": "பாடநூல் விடையான $\\frac{3}{2}$ ($2\\tan^2\\theta + \\sin^2\\theta - 1 = 2(1) + \\frac{1}{2} - 1 = \\frac{3}{2}$ அடிப்படையில்) PDF விடைப்பட்டியலில் (1) எனக் கொடுக்கப்பட்டுள்ளது."
+  },
+  {
+    "id": "ta-u6-b-5",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q5",
+    "difficulty": "medium",
+    "question": "$(1 + \\tan\\theta + \\sec\\theta)(1 + \\cot\\theta - \\operatorname{cosec}\\theta)$-ன் மதிப்பு",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\sin, \\cos$ வடிவில் மாற்றிச் சுருக்குக",
+    "explanation": "$\\frac{(\\cos\\theta+\\sin\\theta+1)(\\sin\\theta+\\cos\\theta-1)}{\\sin\\theta\\cos\\theta} = \\frac{(\\sin\\theta+\\cos\\theta)^2 - 1}{\\sin\\theta\\cos\\theta} = \\frac{2\\sin\\theta\\cos\\theta}{\\sin\\theta\\cos\\theta} = 2$."
+  },
+  {
+    "id": "ta-u6-b-6",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q6",
+    "difficulty": "easy",
+    "question": "$x = a\\tan\\theta$ மற்றும் $y = b\\sec\\theta$ எனில்",
+    "options": [
+      "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 0$",
+      "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$",
+      "$\\frac{y^2}{b^2} - \\frac{x^2}{a^2} = 1$",
+      "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\sec^2\\theta - \\tan^2\\theta = 1$",
+    "explanation": "$\\frac{y}{b} = \\sec\\theta$ மற்றும் $\\frac{x}{a} = \\tan\\theta$ என்பதால் $\\frac{y^2}{b^2} - \\frac{x^2}{a^2} = 1$."
+  },
+  {
+    "id": "ta-u6-b-7",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q7",
+    "difficulty": "easy",
+    "question": "$\\tan\\theta \\operatorname{cosec}^2\\theta - \\tan\\theta$-ன் மதிப்பு",
+    "options": [
+      "$\\cot\\theta$",
+      "$\\cot^2\\theta$",
+      "$\\sin\\theta$",
+      "$\\sec\\theta$"
+    ],
+    "correctIndex": 0,
+    "formula": "$\\operatorname{cosec}^2\\theta - 1 = \\cot^2\\theta$",
+    "explanation": "$\\tan\\theta(\\operatorname{cosec}^2\\theta - 1) = \\tan\\theta \\cdot \\cot^2\\theta = \\cot\\theta$."
+  },
+  {
+    "id": "ta-u6-b-8",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q8",
+    "difficulty": "easy",
+    "question": "$\\sin^2\\theta + \\frac{1}{1+\\tan^2\\theta}$-ன் மதிப்பு",
+    "options": [
+      "$\\tan^2\\theta$",
+      "$\\cot^2\\theta$",
+      "$0$",
+      "$1$"
+    ],
+    "correctIndex": 3,
+    "formula": "$1 + \\tan^2\\theta = \\sec^2\\theta$",
+    "explanation": "$\\sin^2\\theta + \\frac{1}{\\sec^2\\theta} = \\sin^2\\theta + \\cos^2\\theta = 1$."
+  },
+  {
+    "id": "ta-u6-b-9",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q9",
+    "difficulty": "hard",
+    "question": "இரண்டு நபர்களுக்கு இடைப்பட்ட தொலைவு '$x$' மீ ஆகும். முதல் நபரின் உயரமானது இரண்டாவது நபரின் உயரத்தைப் போல இரு மடங்காக உள்ளது. அவர்களுக்கு இடைப்பட்ட தொலைவு நேர்கோட்டின் மையப் புள்ளியிலிருந்து இரு நபர்களின் உச்சியின் ஏற்றக் கோணங்கள் நிரப்புக்கோணங்கள் எனில், குட்டையாக உள்ள நபரின் உயரம் (மீட்டரில்) காண்க.",
+    "options": [
+      "$2x$",
+      "$\\sqrt{2} x$",
+      "$\\frac{x}{\\sqrt{2}}$",
+      "$\\frac{x}{2\\sqrt{2}}$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\tan\\theta \\cdot \\tan(90^\\circ - \\theta) = 1$",
+    "explanation": "குட்டையான நபரின் உயரம் $h$ எனில் $\\frac{2h}{x/2} \\cdot \\frac{h}{x/2} = 1 \\implies 8h^2 = x^2 \\implies h = \\frac{x}{2\\sqrt{2}}$."
+  },
+  {
+    "id": "ta-u6-b-10",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q10",
+    "difficulty": "medium",
+    "question": "ஒரு கோபுரத்தின் உயரம் $60$ மீ ஆகும். சூரியனைக் காணும் ஏற்றக்கோணம் $30^\\circ$-யிலிருந்து $45^\\circ$ ஆக உயரும்போது, கோபுரத்தின் நிழலானது $x$-மீ குறைகிறது எனில், $x$-ன் மதிப்பு",
+    "options": [
+      "$43\\text{ மீ}$",
+      "$41.92\\text{ மீ}$",
+      "$43.92\\text{ மீ}$",
+      "$45.6\\text{ மீ}$"
+    ],
+    "correctIndex": 2,
+    "formula": "$x = h(\\cot 30^\\circ - \\cot 45^\\circ)$",
+    "explanation": "$x = 60(\\sqrt{3} - 1) = 60(1.732 - 1) = 43.92\\text{ மீ}$."
+  },
+  {
+    "id": "ta-u6-b-11",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q11",
+    "difficulty": "hard",
+    "question": "பல அடுக்குக் கட்டடத்தின் உச்சியிலிருந்து $20$ மீ உயரமுள்ள கட்டடத்தின் உச்சி, அடி ஆகியவற்றின் இறக்கக்கோணங்கள் முறையே $30^\\circ$ மற்றும் $60^\\circ$ எனில், பல அடுக்குக் கட்டடத்தின் உயரம் மற்றும் இரு கட்டடங்களுக்கு இடையேயுள்ள தொலைவானது (மீட்டரில்)",
+    "options": [
+      "$30, 10\\sqrt{3}$",
+      "$30, 5\\sqrt{3}$",
+      "$20, 10$",
+      "$20, 10\\sqrt{3}$"
+    ],
+    "correctIndex": 0,
+    "formula": "$\\tan 30^\\circ = \\frac{h - 20}{d}, \\; \\tan 60^\\circ = \\frac{h}{d}$",
+    "explanation": "$\\frac{h}{h - 20} = \\frac{\\tan 60^\\circ}{\\tan 30^\\circ} = 3 \\implies h = 30\\text{ மீ}$ மற்றும் $d = \\frac{30}{\\sqrt{3}} = 10\\sqrt{3}\\text{ மீ}$."
+  },
+  {
+    "id": "ta-u6-b-12",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q12",
+    "difficulty": "hard",
+    "question": "ஓர் ஏரியின் மேலே $h$ மீ உயரத்தில் உள்ள ஒரு புள்ளியிலிருந்து மேகத்திற்கு உள்ள ஏற்றக்கோணம் $\\beta$. மேக பிம்பத்தின் இறக்கக் கோணம் $45^\\circ$ எனில், ஏரியில் இருந்து மேகத்திற்கு உள்ள உயரமானது",
+    "options": [
+      "$\\frac{h(1-\\tan\\beta)}{1+\\tan\\beta}$",
+      "$\\frac{h(1+\\tan\\beta)}{1-\\tan\\beta}$",
+      "$h\\tan(45^\\circ - \\beta)$",
+      "இவை ஒன்றும் இல்லை"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\tan\\beta = \\frac{H - h}{d}, \\; \\tan 45^\\circ = \\frac{H + h}{d}$",
+    "explanation": "$d = H + h$ என்பதால் $\\tan\\beta = \\frac{H - h}{H + h} \\implies H = \\frac{h(1 + \\tan\\beta)}{1 - \\tan\\beta}$."
+  },
+  {
+    "id": "ta-u6-b-13",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q13",
+    "difficulty": "hard",
+    "question": "ஒரு மின்கம்பமானது அதன் அடியில் சமதளப் பரப்பில் உள்ள ஒரு புள்ளியில் $30^\\circ$ கோணத்தை ஏற்படுத்துகிறது. முதல் புள்ளிக்கு '$b$' மீ உயரத்தில் உள்ள இரண்டாவது புள்ளியிலிருந்து மின்கம்பத்தின் அடிக்கு இறக்கக்கோணம் $60^\\circ$. எனில், மின் கம்பத்தின் உயரமானது",
+    "options": [
+      "$\\frac{b}{3}$",
+      "$\\frac{b}{\\sqrt{3}}$",
+      "$\\sqrt{3} b$",
+      "$\\frac{b}{2}$"
+    ],
+    "correctIndex": 0,
+    "formula": "$d = b\\cot 60^\\circ, \\; h = d\\tan 30^\\circ$",
+    "explanation": "$d = \\frac{b}{\\sqrt{3}}$ என்பதால் மின்கம்பத்தின் உயரம் $h = \\frac{b}{\\sqrt{3}} \\cdot \\frac{1}{\\sqrt{3}} = \\frac{b}{3}$."
+  },
+  {
+    "id": "ta-u6-b-14",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q14",
+    "difficulty": "easy",
+    "question": "ஒரு கோபுரத்தின் உயரத்திற்கும், அதன் நிழலின் நீளத்திற்கும் உள்ள விகிதம் $\\sqrt{3} : 1$, எனில் சூரியனைக் காணும் ஏற்றக்கோண அளவானது",
+    "options": [
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\tan\\theta = \\frac{\\text{உயரம்}}{\\text{நிழல்}}$",
+    "explanation": "$\\tan\\theta = \\frac{\\sqrt{3}}{1} = \\sqrt{3} \\implies \\theta = 60^\\circ$."
+  },
+  {
+    "id": "ta-u6-b-15",
+    "unitId": 6,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q15",
+    "difficulty": "medium",
+    "question": "$a\\cot\\theta + b\\operatorname{cosec}\\theta = p$ மற்றும் $b\\cot\\theta + a\\operatorname{cosec}\\theta = q$ எனில், $p^2 - q^2$-ன் மதிப்பு",
+    "options": [
+      "$a^2 + b^2$",
+      "$a^2 - b^2$",
+      "$b^2 - a^2$",
+      "$b - a$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\operatorname{cosec}^2\\theta - \\cot^2\\theta = 1$",
+    "explanation": "$p^2 - q^2 = (a^2 - b^2)(\\cot^2\\theta - \\operatorname{cosec}^2\\theta) = -(a^2 - b^2) = b^2 - a^2$."
+  }
+]

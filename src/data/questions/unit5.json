@@ -1,0 +1,242 @@
+[
+  {
+    "id": "u5-b-1",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The area of triangle formed by the points $(-5, 0)$, $(0, -5)$ and $(5, 0)$ is",
+    "options": [
+      "$0\\text{ sq.units}$",
+      "$25\\text{ sq.units}$",
+      "$5\\text{ sq.units}$",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}$",
+    "explanation": "The points $(-5,0)$ and $(5,0)$ lie on the $X$-axis forming a base of length $10$ units, and $(0,-5)$ gives a height of $5$ units. Area $= \\frac{1}{2} \\times 10 \\times 5 = 25\\text{ sq.units}$."
+  },
+  {
+    "id": "u5-b-2",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "A man walks near a wall, such that the distance between him and the wall is $10$ units. Consider the wall to be the $Y$-axis. The path travelled by the man is",
+    "options": [
+      "$x = 10$",
+      "$y = 10$",
+      "$x = 0$",
+      "$y = 0$"
+    ],
+    "correctIndex": 0,
+    "formula": "Line parallel to $Y$-axis at distance $a$: $x = a$",
+    "explanation": "The distance from the $Y$-axis is given by the $x$-coordinate. Maintaining a constant distance of $10$ units gives $x = 10$."
+  },
+  {
+    "id": "u5-b-3",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The straight line given by the equation $x = 11$ is",
+    "options": [
+      "parallel to $X$ axis",
+      "parallel to $Y$ axis",
+      "passing through the origin",
+      "passing through the point $(0, 11)$"
+    ],
+    "correctIndex": 1,
+    "formula": "$x = c$ is always parallel to the $Y$-axis",
+    "explanation": "For every $y$, the $x$-coordinate remains constant at $11$, forming a vertical line parallel to the $Y$-axis."
+  },
+  {
+    "id": "u5-b-4",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "If $(5, 7)$, $(3, p)$ and $(6, 6)$ are collinear, then the value of $p$ is",
+    "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$12$"
+    ],
+    "correctIndex": 2,
+    "formula": "Slope $m_{AB} = m_{AC}$ for collinear points",
+    "explanation": "Slope between $(5, 7)$ and $(6, 6)$ is $\\frac{6 - 7}{6 - 5} = -1$. Equating to slope with $(3, p)$: $\\frac{p - 7}{3 - 5} = -1 \\implies p - 7 = 2 \\implies p = 9$."
+  },
+  {
+    "id": "u5-b-5",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The point of intersection of $3x - y = 4$ and $x + y = 8$ is",
+    "options": [
+      "$(5, 3)$",
+      "$(2, 4)$",
+      "$(3, 5)$",
+      "$(4, 4)$"
+    ],
+    "correctIndex": 2,
+    "formula": "Solve simultaneous linear equations",
+    "explanation": "Adding both equations: $(3x - y) + (x + y) = 4 + 8 \\implies 4x = 12 \\implies x = 3$. Then $y = 8 - 3 = 5$, giving $(3, 5)$."
+  },
+  {
+    "id": "u5-b-6",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "The slope of the line joining $(12, 3)$, $(4, a)$ is $\\frac{1}{8}$. The value of $a$ is",
+    "options": [
+      "$1$",
+      "$4$",
+      "$-5$",
+      "$2$"
+    ],
+    "correctIndex": 3,
+    "formula": "$m = \\frac{y_2 - y_1}{x_2 - x_1}$",
+    "explanation": "$\\frac{a - 3}{4 - 12} = \\frac{1}{8} \\implies \\frac{a - 3}{-8} = \\frac{1}{8} \\implies a - 3 = -1 \\implies a = 2$."
+  },
+  {
+    "id": "u5-b-7",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The slope of the line which is perpendicular to line joining the points $(0, 0)$ and $(-8, 8)$ is",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$\\frac{1}{3}$",
+      "$-8$"
+    ],
+    "correctIndex": 1,
+    "formula": "$m_1 \\cdot m_2 = -1$",
+    "explanation": "Slope of the given line is $m_1 = \\frac{8 - 0}{-8 - 0} = -1$. The perpendicular slope is $m_2 = -\\frac{1}{m_1} = 1$."
+  },
+  {
+    "id": "u5-b-8",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "If slope of the line $PQ$ is $\\frac{1}{\\sqrt{3}}$ then the slope of the perpendicular bisector of $PQ$ is",
+    "options": [
+      "$\\sqrt{3}$",
+      "$-\\sqrt{3}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$0$"
+    ],
+    "correctIndex": 1,
+    "formula": "$m_{\\perp} = -\\frac{1}{m}$",
+    "explanation": "The perpendicular bisector is perpendicular to $PQ$, so its slope is $-\\frac{1}{1/\\sqrt{3}} = -\\sqrt{3}$."
+  },
+  {
+    "id": "u5-b-9",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "If $A$ is a point on the $Y$-axis whose ordinate is $8$ and $B$ is a point on the $X$-axis whose abscissa is $5$ then the equation of the line $AB$ is",
+    "options": [
+      "$8x + 5y = 40$",
+      "$8x - 5y = 40$",
+      "$x = 8$",
+      "$y = 5$"
+    ],
+    "correctIndex": 0,
+    "formula": "Intercept form: $\\frac{x}{a} + \\frac{y}{b} = 1$",
+    "explanation": "Here $x$-intercept $a = 5$ and $y$-intercept $b = 8$. Thus $\\frac{x}{5} + \\frac{y}{8} = 1 \\implies 8x + 5y = 40$."
+  },
+  {
+    "id": "u5-b-10",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "The equation of a line passing through the origin and perpendicular to the line $7x - 3y + 4 = 0$ is",
+    "options": [
+      "$7x - 3y + 4 = 0$",
+      "$3x - 7y + 4 = 0$",
+      "$3x + 7y = 0$",
+      "$7x - 3y = 0$"
+    ],
+    "correctIndex": 2,
+    "formula": "Line perpendicular to $ax + by + c = 0$ is $bx - ay + k = 0$",
+    "explanation": "A line perpendicular to $7x - 3y + 4 = 0$ has the form $3x + 7y + k = 0$. Since it passes through $(0,0)$, $k = 0$, giving $3x + 7y = 0$."
+  },
+  {
+    "id": "u5-b-11",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "Consider four straight lines: (i) $l_1 : 3y = 4x + 5$ (ii) $l_2 : 4y = 3x - 1$ (iii) $l_3 : 4y + 3x = 5$ (iv) $l_4 : 4x + 3y = 2$. Which of the following statement is true?",
+    "options": [
+      "$l_1$ and $l_2$ are perpendicular",
+      "$l_1$ and $l_4$ are parallel",
+      "$l_2$ and $l_4$ are perpendicular",
+      "$l_2$ and $l_3$ are parallel"
+    ],
+    "correctIndex": 2,
+    "formula": "Slopes $m_2 = \\frac{3}{4}, \\; m_4 = -\\frac{4}{3} \\implies m_2 m_4 = -1$",
+    "explanation": "Slopes are $m_1 = \\frac{4}{3}$, $m_2 = \\frac{3}{4}$, $m_3 = -\\frac{3}{4}$, $m_4 = -\\frac{4}{3}$. Since $m_2 \\cdot m_4 = \\frac{3}{4} \\times \\left(-\\frac{4}{3}\\right) = -1$, $l_2$ and $l_4$ are perpendicular."
+  },
+  {
+    "id": "u5-b-12",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "A straight line has equation $8y = 4x + 21$. Which of the following is true",
+    "options": [
+      "The slope is $0.5$ and the $y$ intercept is $2.6$",
+      "The slope is $5$ and the $y$ intercept is $1.6$",
+      "The slope is $0.5$ and the $y$ intercept is $1.6$",
+      "The slope is $5$ and the $y$ intercept is $2.6$"
+    ],
+    "correctIndex": 0,
+    "formula": "$y = mx + c$",
+    "explanation": "Dividing by $8$: $y = \\frac{4}{8}x + \\frac{21}{8} = 0.5x + 2.625$. So the slope is $0.5$ and the $y$-intercept is approximately $2.6$."
+  },
+  {
+    "id": "u5-b-13",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "When proving that a quadrilateral is a trapezium, it is necessary to show",
+    "options": [
+      "Two sides are parallel.",
+      "Two parallel and two non-parallel sides.",
+      "Opposite sides are parallel.",
+      "All sides are of equal length."
+    ],
+    "correctIndex": 1,
+    "formula": "Trapezium: exactly one pair of opposite sides parallel",
+    "explanation": "To prove a quadrilateral is a trapezium, we must show one pair of opposite sides is parallel (equal slopes) and the other pair is non-parallel (unequal slopes)."
+  },
+  {
+    "id": "u5-b-14",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "When proving that a quadrilateral is a parallelogram by using slopes you must find",
+    "options": [
+      "The slopes of two sides",
+      "The slopes of two pair of opposite sides",
+      "The lengths of all sides",
+      "Both the lengths and slopes of two sides"
+    ],
+    "correctIndex": 1,
+    "formula": "Parallelogram: both pairs of opposite sides have equal slopes",
+    "explanation": "In a parallelogram, both pairs of opposite sides are parallel, which is verified by finding the slopes of both pairs of opposite sides. (Note: PDF answer key prints (1), whereas mathematically (2) is correct.)"
+  },
+  {
+    "id": "u5-b-15",
+    "unitId": 5,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "$(2, 1)$ is the point of intersection of two lines.",
+    "options": [
+      "$x - y - 3 = 0; \\; 3x - y - 7 = 0$",
+      "$x + y = 3; \\; 3x + y = 7$",
+      "$3x + y = 3; \\; x + y = 7$",
+      "$x + 3y - 3 = 0; \\; x - y - 7 = 0$"
+    ],
+    "correctIndex": 1,
+    "formula": "Point of intersection satisfies both equations",
+    "explanation": "Substituting $(2, 1)$ into $x + y = 3$ and $3x + y = 7$ gives $2 + 1 = 3$ and $3(2) + 1 = 7$. Both equations are satisfied, matching PDF key (2)."
+  }
+]

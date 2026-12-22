@@ -1,0 +1,242 @@
+[
+  {
+    "id": "u8-b-1",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "Which of the following is not a measure of dispersion?",
+    "options": [
+      "Range",
+      "Standard deviation",
+      "Arithmetic mean",
+      "Variance"
+    ],
+    "correctIndex": 2,
+    "formula": "Measures of central tendency vs. dispersion",
+    "explanation": "Arithmetic mean is a measure of central tendency, whereas range, standard deviation, and variance measure dispersion (spread) of data."
+  },
+  {
+    "id": "u8-b-2",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The range of the data $8, 8, 8, 8, 8 \\dots 8$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$8$",
+      "$3$"
+    ],
+    "correctIndex": 0,
+    "formula": "$\\text{Range} = L - S$",
+    "explanation": "Largest value $L = 8$ and smallest value $S = 8$, so $\\text{Range} = 8 - 8 = 0$."
+  },
+  {
+    "id": "u8-b-3",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The sum of all deviations of the data from its mean is",
+    "options": [
+      "Always positive",
+      "always negative",
+      "zero",
+      "non-zero integer"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\sum (x_i - \\bar{x}) = 0$",
+    "explanation": "By definition of arithmetic mean $\\bar{x} = \\frac{\\sum x_i}{n}$, the sum of deviations $\\sum (x_i - \\bar{x})$ always equals zero."
+  },
+  {
+    "id": "u8-b-4",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "The mean of $100$ observations is $40$ and their standard deviation is $3$. The sum of squares of all deviations is",
+    "options": [
+      "$40000$",
+      "$160900$",
+      "$160000$",
+      "$30000$"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\sigma^2 = \\frac{\\sum x_i^2}{n} - \\bar{x}^2$",
+    "explanation": "Using $\\sigma^2 = \\frac{\\sum x_i^2}{n} - \\bar{x}^2$: $9 = \\frac{\\sum x_i^2}{100} - 1600 \\implies \\sum x_i^2 = 160900$ (note: PDF prints \"deviations\" for \"observations\", matching PDF key (2))."
+  },
+  {
+    "id": "u8-b-5",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "Variance of first $20$ natural numbers is",
+    "options": [
+      "$32.25$",
+      "$44.25$",
+      "$33.25$",
+      "$30$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\sigma^2 = \\frac{n^2 - 1}{12}$",
+    "explanation": "For $n = 20$, $\\sigma^2 = \\frac{20^2 - 1}{12} = \\frac{399}{12} = 33.25$."
+  },
+  {
+    "id": "u8-b-6",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The standard deviation of a data is $3$. If each value is multiplied by $5$ then the new variance is",
+    "options": [
+      "$3$",
+      "$15$",
+      "$5$",
+      "$225$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\sigma_{\\text{new}} = |k|\\sigma$, and $\\text{Variance} = \\sigma_{\\text{new}}^2$",
+    "explanation": "New standard deviation $= 5 \\times 3 = 15$. Hence the new variance $= 15^2 = 225$."
+  },
+  {
+    "id": "u8-b-7",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "If the standard deviation of $x, y, z$ is $p$ then the standard deviation of $3x + 5, 3y + 5, 3z + 5$ is",
+    "options": [
+      "$3p + 5$",
+      "$3p$",
+      "$p + 5$",
+      "$9p + 15$"
+    ],
+    "correctIndex": 1,
+    "formula": "Standard deviation is independent of origin shift ($+5$), scales by $|k|$",
+    "explanation": "Adding $5$ does not change standard deviation, while multiplying by $3$ multiplies the standard deviation by $3$, giving $3p$."
+  },
+  {
+    "id": "u8-b-8",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "If the mean and coefficient of variation of a data are $4$ and $87.5\\%$ then the standard deviation is",
+    "options": [
+      "$3.5$",
+      "$3$",
+      "$4.5$",
+      "$2.5$"
+    ],
+    "correctIndex": 0,
+    "formula": "$\\text{C.V.} = \\frac{\\sigma}{\\bar{x}} \\times 100\\%$",
+    "explanation": "$87.5 = \\frac{\\sigma}{4} \\times 100 \\implies \\sigma = \\frac{87.5 \\times 4}{100} = 3.5$."
+  },
+  {
+    "id": "u8-b-9",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "Which of the following is incorrect?",
+    "options": [
+      "$P(A) > 1$",
+      "$0 \\le P(A) \\le 1$",
+      "$P(\\emptyset) = 0$",
+      "$P(A) + P(\\bar{A}) = 1$"
+    ],
+    "correctIndex": 0,
+    "formula": "$0 \\le P(A) \\le 1$",
+    "explanation": "The probability of any event always lies between $0$ and $1$ inclusive, so $P(A) > 1$ is impossible."
+  },
+  {
+    "id": "u8-b-10",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The probability of a red marble selected at random from a jar containing $p$ red, $q$ blue and $r$ green marbles is",
+    "options": [
+      "$\\frac{q}{p+q+r}$",
+      "$\\frac{p}{p+q+r}$",
+      "$\\frac{p+q}{p+q+r}$",
+      "$\\frac{p+r}{p+q+r}$"
+    ],
+    "correctIndex": 1,
+    "formula": "$P(E) = \\frac{n(E)}{n(S)}$",
+    "explanation": "Total marbles $= p + q + r$, and red marbles $= p$, so $P(\\text{red}) = \\frac{p}{p + q + r}$."
+  },
+  {
+    "id": "u8-b-11",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "A page is selected at random from a book. The probability that the digit at units place of the page number chosen is less than $7$ is",
+    "options": [
+      "$\\frac{3}{10}$",
+      "$\\frac{7}{10}$",
+      "$\\frac{3}{9}$",
+      "$\\frac{7}{9}$"
+    ],
+    "correctIndex": 1,
+    "formula": "$S = \\{0, 1, 2, \\dots, 9\\}$",
+    "explanation": "Units digits less than $7$ are $\\{0, 1, 2, 3, 4, 5, 6\\}$ ($7$ digits out of $10$), giving probability $\\frac{7}{10}$."
+  },
+  {
+    "id": "u8-b-12",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The probability of getting a job for a person is $\\frac{x}{3}$. If the probability of not getting the job is $\\frac{2}{3}$ then the value of $x$ is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$1.5$"
+    ],
+    "correctIndex": 1,
+    "formula": "$P(A) + P(\\bar{A}) = 1$",
+    "explanation": "$\\frac{x}{3} + \\frac{2}{3} = 1 \\implies \\frac{x}{3} = \\frac{1}{3} \\implies x = 1$."
+  },
+  {
+    "id": "u8-b-13",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "Kamalam went to play a lucky draw contest. $135$ tickets of the lucky draw were sold. If the probability of Kamalam winning is $\\frac{1}{9}$, then the number of tickets bought by Kamalam is",
+    "options": [
+      "$5$",
+      "$10$",
+      "$15$",
+      "$20$"
+    ],
+    "correctIndex": 2,
+    "formula": "$n(A) = P(A) \\times n(S)$",
+    "explanation": "Number of tickets bought $= \\frac{1}{9} \\times 135 = 15$."
+  },
+  {
+    "id": "u8-b-14",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "If a letter is chosen at random from the English alphabets $\\{a, b, \\dots, z\\}$, then the probability that the letter chosen precedes $x$ is",
+    "options": [
+      "$\\frac{12}{13}$",
+      "$\\frac{1}{13}$",
+      "$\\frac{23}{26}$",
+      "$\\frac{3}{26}$"
+    ],
+    "correctIndex": 2,
+    "formula": "$P(E) = \\frac{n(E)}{26}$",
+    "explanation": "Since $x$ is the $24^{\\text{th}}$ letter of the $26$-letter alphabet, there are $23$ letters ($a$ to $w$) preceding $x$. Probability $= \\frac{23}{26}$."
+  },
+  {
+    "id": "u8-b-15",
+    "unitId": 8,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "A purse contains $10$ notes of Rs.$2000$, $15$ notes of Rs.$500$, and $25$ notes of Rs.$200$. One note is drawn at random. What is the probability that the note is either a Rs.$500$ note or Rs.$200$ note?",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{5}$"
+    ],
+    "correctIndex": 3,
+    "formula": "$P(A \\cup B) = P(A) + P(B)$ for mutually exclusive events",
+    "explanation": "Total notes $= 10 + 15 + 25 = 50$. Favourable notes (Rs.$500$ or Rs.$200$) $= 15 + 25 = 40$. Probability $= \\frac{40}{50} = \\frac{4}{5}$."
+  }
+]

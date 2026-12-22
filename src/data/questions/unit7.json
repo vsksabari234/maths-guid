@@ -1,0 +1,242 @@
+[
+  {
+    "id": "u7-b-1",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The curved surface area of a right circular cone of height $15\\text{ cm}$ and base diameter $16\\text{ cm}$ is",
+    "options": [
+      "$60\\pi\\text{ cm}^2$",
+      "$68\\pi\\text{ cm}^2$",
+      "$120\\pi\\text{ cm}^2$",
+      "$136\\pi\\text{ cm}^2$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\text{CSA of cone} = \\pi r l$, where $l = \\sqrt{r^2 + h^2}$",
+    "explanation": "Radius $r = \\frac{16}{2} = 8\\text{ cm}$, $h = 15\\text{ cm}$. Slant height $l = \\sqrt{8^2 + 15^2} = \\sqrt{289} = 17\\text{ cm}$. $\\text{CSA} = \\pi(8)(17) = 136\\pi\\text{ cm}^2$."
+  },
+  {
+    "id": "u7-b-2",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "If two solid hemispheres of same base radius $r$ units are joined together along their bases, then curved surface area of this new solid is",
+    "options": [
+      "$4\\pi r^2\\text{ sq. units}$",
+      "$6\\pi r^2\\text{ sq. units}$",
+      "$3\\pi r^2\\text{ sq. units}$",
+      "$8\\pi r^2\\text{ sq. units}$"
+    ],
+    "correctIndex": 0,
+    "formula": "Surface area of sphere $= 4\\pi r^2$",
+    "explanation": "Joining two identical hemispheres along their flat circular bases produces a sphere of radius $r$, whose surface area is $4\\pi r^2$."
+  },
+  {
+    "id": "u7-b-3",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The height of a right circular cone whose radius is $5\\text{ cm}$ and slant height is $13\\text{ cm}$ will be",
+    "options": [
+      "$12\\text{ cm}$",
+      "$10\\text{ cm}$",
+      "$13\\text{ cm}$",
+      "$5\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "formula": "$h = \\sqrt{l^2 - r^2}$",
+    "explanation": "$h = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12\\text{ cm}$."
+  },
+  {
+    "id": "u7-b-4",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "If the radius of the base of a right circular cylinder is halved keeping the same height, then the ratio of the volume of the cylinder thus obtained to the volume of original cylinder is",
+    "options": [
+      "$1:2$",
+      "$1:4$",
+      "$1:6$",
+      "$1:8$"
+    ],
+    "correctIndex": 1,
+    "formula": "$V = \\pi r^2 h$",
+    "explanation": "New volume $= \\pi \\left(\\frac{r}{2}\\right)^2 h = \\frac{1}{4}\\pi r^2 h$. Therefore the ratio is $1 : 4$."
+  },
+  {
+    "id": "u7-b-5",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "The total surface area of a cylinder whose radius is $\\frac{1}{3}$ of its height is",
+    "options": [
+      "$\\frac{9\\pi h^2}{8}\\text{ sq. units}$",
+      "$24\\pi h^2\\text{ sq. units}$",
+      "$\\frac{8\\pi h^2}{9}\\text{ sq. units}$",
+      "$\\frac{56\\pi h^2}{9}\\text{ sq. units}$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\text{TSA of cylinder} = 2\\pi r(h + r)$",
+    "explanation": "Substitute $r = \\frac{h}{3}$: $\\text{TSA} = 2\\pi\\left(\\frac{h}{3}\\right)\\left(h + \\frac{h}{3}\\right) = 2\\pi\\left(\\frac{h}{3}\\right)\\left(\\frac{4h}{3}\\right) = \\frac{8\\pi h^2}{9}\\text{ sq. units}$."
+  },
+  {
+    "id": "u7-b-6",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "In a hollow cylinder, the sum of the external and internal radii is $14\\text{ cm}$ and the width is $4\\text{ cm}$. If its height is $20\\text{ cm}$, the volume of the material in it is",
+    "options": [
+      "$5600\\pi\\text{ cm}^3$",
+      "$11200\\pi\\text{ cm}^3$",
+      "$56\\pi\\text{ cm}^3$",
+      "$3600\\pi\\text{ cm}^3$"
+    ],
+    "correctIndex": 1,
+    "formula": "$V = \\pi(R + r)(R - r)h$",
+    "explanation": "With $R + r = 14\\text{ cm}$, width $R - r = 4\\text{ cm}$, and $h = 20\\text{ cm}$, $V = \\pi(14)(4)(20) = 1120\\pi\\text{ cm}^3$. (Note: PDF prints $11200\\pi\\text{ cm}^3$ with an extra zero and lists (2) in its answer key.)"
+  },
+  {
+    "id": "u7-b-7",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "If the radius of the base of a cone is tripled and the height is doubled then the volume is",
+    "options": [
+      "made 6 times",
+      "made 18 times",
+      "made 12 times",
+      "unchanged"
+    ],
+    "correctIndex": 1,
+    "formula": "$V = \\frac{1}{3}\\pi r^2 h$",
+    "explanation": "New volume $= \\frac{1}{3}\\pi (3r)^2 (2h) = 9 \\times 2 \\times \\frac{1}{3}\\pi r^2 h = 18V$. So it is made $18$ times."
+  },
+  {
+    "id": "u7-b-8",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "The total surface area of a hemisphere is how many times the square of its radius.",
+    "options": [
+      "$\\pi$",
+      "$4\\pi$",
+      "$3\\pi$",
+      "$2\\pi$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\text{TSA of hemisphere} = 3\\pi r^2$",
+    "explanation": "The total surface area of a solid hemisphere is $3\\pi r^2$, which is $3\\pi$ times $r^2$."
+  },
+  {
+    "id": "u7-b-9",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "A solid sphere of radius $x\\text{ cm}$ is melted and cast into a shape of a solid cone of same radius. The height of the cone is",
+    "options": [
+      "$3x\\text{ cm}$",
+      "$x\\text{ cm}$",
+      "$4x\\text{ cm}$",
+      "$2x\\text{ cm}$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\frac{4}{3}\\pi r^3 = \\frac{1}{3}\\pi r^2 h$",
+    "explanation": "Equating volumes: $\\frac{4}{3}\\pi x^3 = \\frac{1}{3}\\pi x^2 h \\implies h = 4x\\text{ cm}$."
+  },
+  {
+    "id": "u7-b-10",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "A frustum of a right circular cone is of height $16\\text{ cm}$ with radii of its ends as $8\\text{ cm}$ and $20\\text{ cm}$. Then, the volume of the frustum is",
+    "options": [
+      "$3328\\pi\\text{ cm}^3$",
+      "$3228\\pi\\text{ cm}^3$",
+      "$3240\\pi\\text{ cm}^3$",
+      "$3340\\pi\\text{ cm}^3$"
+    ],
+    "correctIndex": 0,
+    "formula": "$V = \\frac{\\pi h}{3}(R^2 + Rr + r^2)$",
+    "explanation": "$V = \\frac{16\\pi}{3}(20^2 + 20\\cdot 8 + 8^2) = \\frac{16\\pi}{3}(400 + 160 + 64) = \\frac{16\\pi}{3}(624) = 16\\pi \\times 208 = 3328\\pi\\text{ cm}^3$."
+  },
+  {
+    "id": "u7-b-11",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "easy",
+    "question": "A shuttle cock used for playing badminton has the shape of the combination of",
+    "options": [
+      "a cylinder and a sphere",
+      "a hemisphere and a cone",
+      "a sphere and a cone",
+      "frustum of a cone and a hemisphere"
+    ],
+    "correctIndex": 3,
+    "formula": "Combined solid geometry",
+    "explanation": "A badminton shuttlecock consists of a hemispherical cork base attached to a conical frustum of feathers."
+  },
+  {
+    "id": "u7-b-12",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "A spherical ball of radius $r_1$ units is melted to make $8$ new identical balls each of radius $r_2$ units. Then $r_1 : r_2$ is",
+    "options": [
+      "$2 : 1$",
+      "$1 : 2$",
+      "$4 : 1$",
+      "$1 : 4$"
+    ],
+    "correctIndex": 0,
+    "formula": "$\\frac{4}{3}\\pi r_1^3 = 8 \\cdot \\frac{4}{3}\\pi r_2^3$",
+    "explanation": "$r_1^3 = 8 r_2^3 \\implies \\left(\\frac{r_1}{r_2}\\right)^3 = 8 \\implies \\frac{r_1}{r_2} = 2$, so $r_1 : r_2 = 2 : 1$."
+  },
+  {
+    "id": "u7-b-13",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "medium",
+    "question": "The volume (in $\\text{cm}^3$) of the greatest sphere that can be cut off from a cylindrical log of wood of base radius $1\\text{ cm}$ and height $5\\text{ cm}$ is",
+    "options": [
+      "$\\frac{4}{3}\\pi$",
+      "$\\frac{10}{3}\\pi$",
+      "$5\\pi$",
+      "$\\frac{20}{3}\\pi$"
+    ],
+    "correctIndex": 0,
+    "formula": "$V = \\frac{4}{3}\\pi r^3$",
+    "explanation": "The diameter of the greatest sphere cannot exceed the cylinder's base diameter ($2\\text{ cm}$), so its radius is $r = 1\\text{ cm}$. Volume $= \\frac{4}{3}\\pi (1)^3 = \\frac{4}{3}\\pi\\text{ cm}^3$."
+  },
+  {
+    "id": "u7-b-14",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "hard",
+    "question": "The height and radius of the cone of which the frustum is a part are $h_1$ units and $r_1$ units respectively. Height of the frustum is $h_2$ units and radius of the smaller base is $r_2$ units. If $h_2 : h_1 = 1 : 2$ then $r_2 : r_1$ is",
+    "options": [
+      "$1 : 3$",
+      "$1 : 2$",
+      "$2 : 1$",
+      "$3 : 1$"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\frac{r_2}{r_1} = \\frac{h_1 - h_2}{h_1}$",
+    "explanation": "Since $h_2 = \\frac{1}{2}h_1$, the upper cone has height $h_1 - h_2 = \\frac{1}{2}h_1$. By similar triangles, $\\frac{r_2}{r_1} = \\frac{h_1 - h_2}{h_1} = \\frac{1}{2}$, so $r_2 : r_1 = 1 : 2$."
+  },
+  {
+    "id": "u7-b-15",
+    "unitId": 7,
+    "source": "Bookback",
+    "difficulty": "hard",
+    "question": "The ratio of the volumes of a cylinder, a cone and a sphere, if each has the same diameter and same height is",
+    "options": [
+      "$1:2:3$",
+      "$2:1:3$",
+      "$1:3:2$",
+      "$3:1:2$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\pi r^2 h : \\frac{1}{3}\\pi r^2 h : \\frac{4}{3}\\pi r^3$ with $h = 2r$",
+    "explanation": "With $h = 2r$, volumes are $\\pi r^2(2r) : \\frac{1}{3}\\pi r^2(2r) : \\frac{4}{3}\\pi r^3 = 2 : \\frac{2}{3} : \\frac{4}{3}$. Multiplying by $\\frac{3}{2}$ gives $3 : 1 : 2$."
+  }
+]

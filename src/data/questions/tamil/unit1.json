@@ -1,0 +1,257 @@
+[
+  {
+    "id": "ta-u1-b-1",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q1",
+    "difficulty": "medium",
+    "question": "$f$ மற்றும் $g$ என்ற இரண்டு சார்புகளும் $f = \\{(0, 1), (2, 0), (3, -4), (4, 2), (5, 7)\\}$, $g = \\{(0, 2), (1, 0), (2, 4), (-4, 2), (7, 0)\\}$ எனக் கொடுக்கப்பட்டால் $f \\circ g$-ன் வீச்சகமானது",
+    "options": [
+      "$\\{0, 1, 2\\}$",
+      "$\\{0, 2, 3, 4, 5\\}$",
+      "$\\{1, 2, 3, 4, 5\\}$",
+      "$\\{-4, 1, 0, 2, 7\\}$"
+    ],
+    "correctIndex": 0,
+    "formula": "$(f \\circ g)(x) = f(g(x))$",
+    "explanation": "$f(g(0))=f(2)=0$, $f(g(1))=f(0)=1$, $f(g(2))=f(4)=2$, $f(g(-4))=f(2)=0$, $f(g(7))=f(0)=1$. எனவே $f \\circ g$-ன் வீச்சகம் $\\{0, 1, 2\\}$ ஆகும்."
+  },
+  {
+    "id": "ta-u1-b-2",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q2",
+    "difficulty": "easy",
+    "question": "$\\{(a, 8), (6, b)\\}$ ஆனது ஒரு சமனிச் சார்பு எனில், $a$ மற்றும் $b$ மதிப்புகளாவன முறையே",
+    "options": [
+      "$(6, 8)$",
+      "$(8, 6)$",
+      "$(8, 8)$",
+      "$(6, 6)$"
+    ],
+    "correctIndex": 1,
+    "formula": "சமனிச் சார்பு: $f(x) = x$",
+    "explanation": "சமனிச் சார்பில் ஒவ்வொரு உறுப்பும் தன்னுடன் தொடர்புபடுத்தப்படும். எனவே $a = 8$ மற்றும் $b = 6$, அதாவது $(8, 6)$ ஆகும்."
+  },
+  {
+    "id": "ta-u1-b-3",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q3",
+    "difficulty": "medium",
+    "question": "$f(x) = (x + 1)^3 - (x - 1)^3$ குறிப்பிடும் சார்பானது",
+    "options": [
+      "ஒரு கனச் சார்பு",
+      "நேரிய சார்பு",
+      "இருபடிச் சார்பு",
+      "தலைகீழ்ச் சார்பு"
+    ],
+    "correctIndex": 2,
+    "formula": "$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$",
+    "explanation": "$(x + 1)^3 - (x - 1)^3 = (x^3 + 3x^2 + 3x + 1) - (x^3 - 3x^2 + 3x - 1) = 6x^2 + 2$. இதன் படி $2$ என்பதால் இது ஒரு இருபடிச் சார்பு ஆகும்."
+  },
+  {
+    "id": "ta-u1-b-4",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q4",
+    "difficulty": "hard",
+    "question": "$f(x) = \\sqrt{1 + x^2}$ எனில்,",
+    "options": [
+      "$f(xy) = f(x) \\cdot f(y)$",
+      "$f(xy) \\le f(x) \\cdot f(y)$",
+      "$f(xy) \\ge f(x) \\cdot f(y)$",
+      "இவற்றில் ஒன்றுமில்லை"
+    ],
+    "correctIndex": 1,
+    "formula": "$f(x) \\cdot f(y) = \\sqrt{(1 + x^2)(1 + y^2)}$",
+    "explanation": "$f(xy) = \\sqrt{1 + x^2y^2}$ மற்றும் $f(x)\\cdot f(y) = \\sqrt{1 + x^2 + y^2 + x^2y^2}$. இங்கு $x^2 + y^2 \\ge 0$ என்பதால் $f(xy) \\le f(x) \\cdot f(y)$ ஆகும்."
+  },
+  {
+    "id": "ta-u1-b-5",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q5",
+    "difficulty": "medium",
+    "question": "$f(x) = 2x^2$ மற்றும் $g(x) = \\frac{1}{3x}$ எனில் $f \\circ g$ ஆனது",
+    "options": [
+      "$\\frac{1}{6x^2}$",
+      "$\\frac{2}{3x^2}$",
+      "$\\frac{2}{9x^2}$",
+      "$\\frac{3}{2x^2}$"
+    ],
+    "correctIndex": 2,
+    "formula": "$(f \\circ g)(x) = f(g(x))$",
+    "explanation": "$(f \\circ g)(x) = f\\left(\\frac{1}{3x}\\right) = 2\\left(\\frac{1}{3x}\\right)^2 = 2 \\cdot \\frac{1}{9x^2} = \\frac{2}{9x^2}$."
+  },
+  {
+    "id": "ta-u1-b-6",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q6",
+    "difficulty": "easy",
+    "question": "$A = \\{1, 2, 3, 4\\}$, $B = \\{4, 8, 9, 10\\}$ என்க. சார்பு $f : A \\to B$ ஆனது $f = \\{(1, 4), (2, 8), (3, 9), (4, 10)\\}$ எனக் கொடுக்கப்பட்டால் $f$ என்பது",
+    "options": [
+      "உட்சார்பு",
+      "பலவற்றிலிருந்து ஒன்றுக்கான சார்பு",
+      "சமனிச் சார்பு",
+      "ஒன்றுக்கொன்றான சார்பு"
+    ],
+    "correctIndex": 3,
+    "formula": "வெவ்வேறு உள்ளீடுகளுக்கு வெவ்வேறு நிழல் உருக்கள்",
+    "explanation": "$A$-ன் ஒவ்வொரு உறுப்பிற்கும் $B$-ல் வெவ்வேறு தனித்த நிழல் உருக்கள் உள்ளதால் $f$ என்பது ஒன்றுக்கொன்றான சார்பு ஆகும்."
+  },
+  {
+    "id": "ta-u1-b-7",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q7",
+    "difficulty": "easy",
+    "question": "$n(A \\times B) = 6$ மற்றும் $A = \\{1, 3\\}$ எனில், $n(B)$ ஆனது",
+    "options": [
+      "$6$",
+      "$3$",
+      "$2$",
+      "$1$"
+    ],
+    "correctIndex": 1,
+    "formula": "$n(A \\times B) = n(A) \\times n(B)$",
+    "explanation": "$n(A) = 2$ மற்றும் $n(A \\times B) = 6$ என்பதால் $2 \\times n(B) = 6 \\implies n(B) = 3$."
+  },
+  {
+    "id": "ta-u1-b-8",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q8",
+    "difficulty": "medium",
+    "question": "$A = \\{1, 2, 3, 4, 5\\}$-லிருந்து, $B$ என்ற கணத்திற்கு $1024$ உறவுகள் உள்ளது எனில், $B$-ல் உள்ள உறுப்புகளின் எண்ணிக்கை",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$8$"
+    ],
+    "correctIndex": 0,
+    "formula": "மொத்த உறவுகளின் எண்ணிக்கை $= 2^{n(A) \\cdot n(B)}$",
+    "explanation": "$2^{5 \\cdot n(B)} = 1024 = 2^{10} \\implies 5 \\cdot n(B) = 10 \\implies n(B) = 2$."
+  },
+  {
+    "id": "ta-u1-b-9",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q9",
+    "difficulty": "easy",
+    "question": "$A = \\{a, b, p\\}$, $B = \\{2, 3\\}$, $C = \\{p, q, r, s\\}$ எனில், $n[(A \\cup C) \\times B]$ ஆனது",
+    "options": [
+      "$8$",
+      "$12$",
+      "$16$",
+      "$20$"
+    ],
+    "correctIndex": 1,
+    "formula": "$n[(A \\cup C) \\times B] = n(A \\cup C) \\times n(B)$",
+    "explanation": "$A \\cup C = \\{a, b, p, q, r, s\\}$ என்பதால் $n(A \\cup C) = 6$. மேலும் $n(B) = 2$ என்பதால் $6 \\times 2 = 12$."
+  },
+  {
+    "id": "ta-u1-b-10",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q10",
+    "difficulty": "medium",
+    "question": "$g = \\{(1, 1), (2, 3), (3, 5), (4, 7)\\}$ என்ற சார்பானது $g(x) = \\alpha x + \\beta$ எனக் கொடுக்கப்பட்டால் $\\alpha, \\beta$-ன் மதிப்பானது",
+    "options": [
+      "$(1, 2)$",
+      "$(-1, 2)$",
+      "$(2, -1)$",
+      "$(-1, -2)$"
+    ],
+    "correctIndex": 2,
+    "formula": "$g(x) = \\alpha x + \\beta$",
+    "explanation": "$\\alpha + \\beta = 1$ மற்றும் $2\\alpha + \\beta = 3$. இரண்டையும் கழிக்க $\\alpha = 2$, மேலும் $\\beta = 1 - 2 = -1$. எனவே $(2, -1)$."
+  },
+  {
+    "id": "ta-u1-b-11",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q11",
+    "difficulty": "easy",
+    "question": "$R = \\{(x, x^2) \\mid x \\text{ ஆனது } 13\\text{-ஐ விடக் குறைவான பகா எண்கள்}\\}$ என்ற உறவின் வீச்சகமானது",
+    "options": [
+      "$\\{4, 9, 25, 49, 121\\}$",
+      "$\\{1, 4, 9, 25, 49, 121\\}$",
+      "$\\{2, 3, 5, 7\\}$",
+      "$\\{2, 3, 5, 7, 11\\}$"
+    ],
+    "correctIndex": 0,
+    "formula": "வீச்சகம் $= \\{y \\mid (x, y) \\in R\\}$",
+    "explanation": "$13$-ஐ விடக் குறைவான பகா எண்கள் $2, 3, 5, 7, 11$. இவற்றின் வர்க்கங்கள் $\\{4, 9, 25, 49, 121\\}$ ஆகும்."
+  },
+  {
+    "id": "ta-u1-b-12",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q12",
+    "difficulty": "easy",
+    "question": "$n(A) = m$ மற்றும் $n(B) = n$ என்க. $A$-யிலிருந்து $B$-க்கு வரையறுக்கப்பட்ட வெற்று கணமில்லாத உறவுகளின் மொத்த எண்ணிக்கை",
+    "options": [
+      "$m^n$",
+      "$n^m$",
+      "$2^{mn}$",
+      "$2^{mn} - 1$"
+    ],
+    "correctIndex": 3,
+    "formula": "வெற்றுக் கணமில்லாத உறவுகள் $= 2^{mn} - 1$",
+    "explanation": "$A \\times B$-ன் மொத்த உட்கணங்கள் $2^{mn}$. வெற்றுக் கணத்தைக் கழித்தால் $2^{mn} - 1$ கிடைக்கும்."
+  },
+  {
+    "id": "ta-u1-b-13",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q13",
+    "difficulty": "easy",
+    "question": "$(a + 2, 4)$ மற்றும் $(5, 2a + b)$ ஆகிய வரிசைச் சோடிகள் சமம் எனில், $(a, b)$ என்பது",
+    "options": [
+      "$(2, -2)$",
+      "$(5, 1)$",
+      "$(2, 3)$",
+      "$(3, -2)$"
+    ],
+    "correctIndex": 3,
+    "formula": "$(x_1, y_1) = (x_2, y_2) \\implies x_1 = x_2, \\; y_1 = y_2$",
+    "explanation": "$a + 2 = 5 \\implies a = 3$ மற்றும் $2(3) + b = 4 \\implies b = -2$. எனவே $(3, -2)$ சரியான விடை (குறிப்பு: PDF விடைப்பட்டியலில் அச்சுப்பிழையாக 1 என உள்ளது)."
+  },
+  {
+    "id": "ta-u1-b-14",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q14",
+    "difficulty": "medium",
+    "question": "$A = \\{1, 2\\}$, $B = \\{1, 2, 3, 4\\}$, $C = \\{5, 6\\}$ மற்றும் $D = \\{5, 6, 7, 8\\}$ எனில், கீழே கொடுக்கப்பட்டவைகளில் எது சரியான கூற்று",
+    "options": [
+      "$(B \\times D) \\subset (A \\times C)$",
+      "$(A \\times C) \\subset (B \\times D)$",
+      "$(A \\times B) \\subset (A \\times D)$",
+      "$(D \\times A) \\subset (B \\times A)$"
+    ],
+    "correctIndex": 1,
+    "formula": "$A \\subset B$ மற்றும் $C \\subset D \\implies (A \\times C) \\subset (B \\times D)$",
+    "explanation": "$A \\subset B$ மற்றும் $C \\subset D$ என்பதால் $(A \\times C)$-ன் ஒவ்வொரு வரிசைச் சோடியும் $(B \\times D)$-ல் இருக்கும்."
+  },
+  {
+    "id": "ta-u1-b-15",
+    "unitId": 1,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q15",
+    "difficulty": "easy",
+    "question": "$f : A \\to B$ ஆனது இருபுறச் சார்பு மற்றும் $n(B) = 7$ எனில் $n(A)$ ஆனது",
+    "options": [
+      "$1$",
+      "$49$",
+      "$14$",
+      "$7$"
+    ],
+    "correctIndex": 3,
+    "formula": "இருபுறச் சார்பில் $n(A) = n(B)$",
+    "explanation": "இருபுறச் சார்பு ஒன்றுக்கொன்றானதாகவும் மேல் சார்பாகவும் இருப்பதால் $n(A) = n(B) = 7$ ஆகும்."
+  }
+]

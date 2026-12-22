@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ta-u4-b-1",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q1",
+    "difficulty": "easy",
+    "question": "இரு வடிவொத்த முக்கோணங்கள் $\\triangle ABC$ மற்றும் $\\triangle PQR$-யின் சுற்றளவுகள் முறையே $36\\text{ செ.மீ}$ மற்றும் $24\\text{ செ.மீ}$ ஆகும். $PQ = 10\\text{ செ.மீ}$ எனில், $AB$-யின் நீளம்",
+    "options": [
+      "$6\\frac{2}{3}\\text{ செ.மீ}$",
+      "$66\\frac{2}{3}\\text{ செ.மீ}$",
+      "$\\frac{10\\sqrt{6}}{3}\\text{ செ.மீ}$",
+      "$15\\text{ செ.மீ}$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\frac{\\text{சுற்றளவு}(\\triangle ABC)}{\\text{சுற்றளவு}(\\triangle PQR)} = \\frac{AB}{PQ}$",
+    "explanation": "$\\frac{36}{24} = \\frac{AB}{10} \\implies AB = \\frac{3}{2} \\times 10 = 15\\text{ செ.மீ}$."
+  },
+  {
+    "id": "ta-u4-b-2",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q2",
+    "difficulty": "medium",
+    "diagramId": "u4-b-4",
+    "question": "கொடுக்கப்பட்ட படத்தில் $ST \\parallel QR$, $PS = 2\\text{ செ.மீ}$ மற்றும் $SQ = 3\\text{ செ.மீ}$. எனில், $\\triangle PQR$-யின் பரப்பளவுக்கும், $\\triangle PST$-யின் பரப்பளவுக்கும் உள்ள விகிதம்",
+    "options": [
+      "$25 : 7$",
+      "$25 : 4$",
+      "$25 : 13$",
+      "$25 : 11$"
+    ],
+    "correctIndex": 1,
+    "formula": "$\\frac{\\text{பரப்பு}(\\triangle PQR)}{\\text{பரப்பு}(\\triangle PST)} = \\left(\\frac{PQ}{PS}\\right)^2$",
+    "explanation": "$PQ = PS + SQ = 2 + 3 = 5\\text{ செ.மீ}$. எனவே பரப்பளவு விகிதம் $\\left(\\frac{5}{2}\\right)^2 = 25 : 4$."
+  },
+  {
+    "id": "ta-u4-b-3",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q3",
+    "difficulty": "easy",
+    "question": "$O$-ஐ மையமாக உடைய வட்டத்திற்கு, வெளியேயுள்ள புள்ளி $P$-யிலிருந்து வரையப்பட்ட தொடுகோடுகள் $PA$ மற்றும் $PB$ ஆகும். $\\angle APB = 70^\\circ$ எனில், $\\angle AOB$-யின் மதிப்பு",
+    "options": [
+      "$120^\\circ$",
+      "$130^\\circ$",
+      "$100^\\circ$",
+      "$110^\\circ$"
+    ],
+    "correctIndex": 3,
+    "formula": "$\\angle APB + \\angle AOB = 180^\\circ$",
+    "explanation": "$\\angle AOB = 180^\\circ - 70^\\circ = 110^\\circ$."
+  },
+  {
+    "id": "ta-u4-b-4",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q4",
+    "difficulty": "easy",
+    "question": "$\\triangle LMN$-யில் $\\angle L = 60^\\circ$, $\\angle M = 50^\\circ$, மேலும், $\\triangle LMN \\sim \\triangle PQR$ எனில், $\\angle R$-யின் மதிப்பு",
+    "options": [
+      "$30^\\circ$",
+      "$40^\\circ$",
+      "$70^\\circ$",
+      "$110^\\circ$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\angle N = 180^\\circ - (\\angle L + \\angle M)$",
+    "explanation": "$\\angle N = 180^\\circ - (60^\\circ + 50^\\circ) = 70^\\circ$. வடிவொத்த முக்கோணங்களில் $\\angle R = \\angle N = 70^\\circ$."
+  },
+  {
+    "id": "ta-u4-b-5",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q5",
+    "difficulty": "medium",
+    "question": "$\\frac{AB}{DE} = \\frac{BC}{FD}$ எனில், $ABC$ மற்றும் $EDF$ எப்பொழுது வடிவொத்தவையாக அமையும்?",
+    "options": [
+      "$\\angle B = \\angle D$",
+      "$\\angle A = \\angle D$",
+      "$\\angle B = \\angle E$",
+      "$\\angle A = \\angle F$"
+    ],
+    "correctIndex": 0,
+    "formula": "ப-கோ-ப (SAS) வடிவொத்தமைத் தேற்றம்",
+    "explanation": "$AB, BC$ பக்கங்களுக்கு இடைப்பட்ட கோணம் $\\angle B$ மற்றும் $DE, FD$ பக்கங்களுக்கு இடைப்பட்ட கோணம் $\\angle D$ சமமாக இருக்க வேண்டும் ($\\angle B = \\angle D$)."
+  },
+  {
+    "id": "ta-u4-b-6",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q6",
+    "difficulty": "hard",
+    "diagramId": "u4-b-10",
+    "question": "கொடுக்கப்பட்ட படத்தில், $PR = 26\\text{ செ.மீ}$, $QR = 24\\text{ செ.மீ}$, $\\angle PAQ = 90^\\circ$, $PA = 6\\text{ செ.மீ}$ மற்றும் $QA = 8\\text{ செ.மீ}$. $\\angle PQR$-ஐக் காண்க.",
+    "options": [
+      "$90^\\circ$",
+      "$85^\\circ$",
+      "$80^\\circ$",
+      "$75^\\circ$"
+    ],
+    "correctIndex": 0,
+    "formula": "பிதாகரஸ் தேற்றத்தின் மறுதலை",
+    "explanation": "$PQ = \\sqrt{6^2 + 8^2} = 10\\text{ செ.மீ}$. மேலும் $PQ^2 + QR^2 = 10^2 + 24^2 = 676 = 26^2 = PR^2$ என்பதால் $\\angle PQR = 90^\\circ$."
+  },
+  {
+    "id": "ta-u4-b-7",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q7",
+    "difficulty": "easy",
+    "question": "$6\\text{ மீ}$ மற்றும் $11\\text{ மீ}$ உயரமுள்ள இரு கம்பங்கள் சமதளத் தரையில் செங்குத்தாக உள்ளன. அவற்றின் அடிகளுக்கு இடையேயுள்ள தொலைவு $12\\text{ மீ}$ எனில், அவற்றின் உச்சிகளுக்கு இடையே உள்ள தொலைவு என்ன?",
+    "options": [
+      "$12.8\\text{ மீ}$",
+      "$13\\text{ மீ}$",
+      "$14\\text{ மீ}$",
+      "$15\\text{ மீ}$"
+    ],
+    "correctIndex": 1,
+    "formula": "$d = \\sqrt{(\\Delta h)^2 + 12^2}$",
+    "explanation": "உயர வித்தியாசம் $= 11 - 6 = 5\\text{ மீ}$. தொலைவு $= \\sqrt{5^2 + 12^2} = \\sqrt{169} = 13\\text{ மீ}$."
+  },
+  {
+    "id": "ta-u4-b-8",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q8",
+    "difficulty": "easy",
+    "question": "இருசமபக்க முக்கோணம் $\\triangle ABC$-யில் $\\angle C = 90^\\circ$ மற்றும் $AC = 5\\text{ செ.மீ}$, எனில் $AB$ ஆனது",
+    "options": [
+      "$5\\sqrt{2}\\text{ செ.மீ}$",
+      "$10\\text{ செ.மீ}$",
+      "$2.5\\text{ செ.மீ}$",
+      "$5\\text{ செ.மீ}$"
+    ],
+    "correctIndex": 0,
+    "formula": "$AB^2 = AC^2 + BC^2$",
+    "explanation": "$AC = BC = 5\\text{ செ.மீ}$ என்பதால் $AB = \\sqrt{5^2 + 5^2} = 5\\sqrt{2}\\text{ செ.மீ}$."
+  },
+  {
+    "id": "ta-u4-b-9",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q9",
+    "difficulty": "easy",
+    "question": "$\\triangle ABC$-யில் $AD$ ஆனது, $\\angle BAC$-யின் இருசமவெட்டி. $AB = 8\\text{ செ.மீ}$, $BD = 6\\text{ செ.மீ}$ மற்றும் $DC = 3\\text{ செ.மீ}$ எனில், பக்கம் $AC$-யின் நீளம்",
+    "options": [
+      "$3\\text{ செ.மீ}$",
+      "$4\\text{ செ.மீ}$",
+      "$6\\text{ செ.மீ}$",
+      "$8\\text{ செ.மீ}$"
+    ],
+    "correctIndex": 1,
+    "formula": "கோண இருசமவெட்டித் தேற்றம்: $\\frac{AB}{AC} = \\frac{BD}{DC}$",
+    "explanation": "$\\frac{8}{AC} = \\frac{6}{3} = 2 \\implies AC = 4\\text{ செ.மீ}$."
+  },
+  {
+    "id": "ta-u4-b-10",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q10",
+    "difficulty": "medium",
+    "question": "$\\triangle ABC$-யில் $DE \\parallel BC$. $AB = 3.6\\text{ செ.மீ}$, $AC = 2.4\\text{ செ.மீ}$ மற்றும் $AD = 2.1\\text{ செ.மீ}$ எனில், $AE$-யின் நீளம்",
+    "options": [
+      "$1.05\\text{ செ.மீ}$",
+      "$1.2\\text{ செ.மீ}$",
+      "$1.4\\text{ செ.மீ}$",
+      "$1.8\\text{ செ.மீ}$"
+    ],
+    "correctIndex": 2,
+    "formula": "தேல்ஸ் தேற்றம்: $\\frac{AD}{AB} = \\frac{AE}{AC}$",
+    "explanation": "$\\frac{2.1}{3.6} = \\frac{AE}{2.4} \\implies AE = \\frac{2.1 \\times 2.4}{3.6} = 1.4\\text{ செ.மீ}$."
+  },
+  {
+    "id": "ta-u4-b-11",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q11",
+    "difficulty": "medium",
+    "diagramId": "u4-b-15",
+    "question": "படத்தில் உள்ளவாறு $O$-ஐ மையமாகக் கொண்ட வட்டத்தின் தொடுகோடு $PR$ எனில், $\\angle POQ$ ஆனது",
+    "options": [
+      "$90^\\circ$",
+      "$120^\\circ$",
+      "$100^\\circ$",
+      "$110^\\circ$"
+    ],
+    "correctIndex": 1,
+    "formula": "$OP \\perp PR$ மற்றும் $OP = OQ$",
+    "explanation": "$\\angle OPR = 90^\\circ$ மற்றும் $\\angle RPQ = 60^\\circ$ என்பதால் $\\angle OPQ = 30^\\circ$. $OP = OQ$ என்பதால் $\\angle POQ = 180^\\circ - 60^\\circ = 120^\\circ$."
+  },
+  {
+    "id": "ta-u4-b-12",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q12",
+    "difficulty": "medium",
+    "diagramId": "u4-b-14",
+    "question": "படத்தில் $O$-ஐ மையமாக உடைய வட்டத்தின் தொடுகோடுகள் $CP$ மற்றும் $CQ$ ஆகும். $ARB$ ஆனது வட்டத்தின் மீதுள்ள புள்ளி $R$ வழியாகச் செல்லும் மற்றொரு தொடுகோடு ஆகும். $CP = 11\\text{ செ.மீ}$ மற்றும் $BC = 7\\text{ செ.மீ}$ எனில் $BR$-யின் நீளம்",
+    "options": [
+      "$8\\text{ செ.மீ}$",
+      "$6\\text{ செ.மீ}$",
+      "$5\\text{ செ.மீ}$",
+      "$4\\text{ செ.மீ}$"
+    ],
+    "correctIndex": 3,
+    "formula": "வெளிப்புள்ளித் தொடுகோடுகள் சமம்",
+    "explanation": "$CQ = CP = 11\\text{ செ.மீ}$ மற்றும் $BR = BQ$. எனவே $BR = 11 - 7 = 4\\text{ செ.மீ}$."
+  },
+  {
+    "id": "ta-u4-b-13",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q13",
+    "difficulty": "medium",
+    "diagramId": "u4-b-8",
+    "question": "கொடுக்கப்பட்ட படத்தில், $\\angle BAC = 90^\\circ$ மற்றும் $AD \\perp BC$ எனில்,",
+    "options": [
+      "$BD \\cdot CD = BC^2$",
+      "$AB \\cdot AC = BC^2$",
+      "$BD \\cdot CD = AD^2$",
+      "$AB \\cdot AC = AD^2$"
+    ],
+    "correctIndex": 2,
+    "formula": "$\\triangle ABD \\sim \\triangle CAD \\implies \\frac{BD}{AD} = \\frac{AD}{CD}$",
+    "explanation": "$\\triangle ABD \\sim \\triangle CAD$ என்பதால் $BD \\cdot CD = AD^2$ சரியான விடை (குறிப்பு: Shuffled PDF விடைப்பட்டியலில் அச்சுப்பிழையாக 1 என உள்ளது)."
+  },
+  {
+    "id": "ta-u4-b-14",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q14",
+    "difficulty": "easy",
+    "question": "வட்டத்தின் வெளிப்புறப் புள்ளியிலிருந்து வட்டத்திற்கு எத்தனை தொடுகோடுகள் வரையலாம்?",
+    "options": [
+      "பூஜ்ஜியம்",
+      "ஒன்று",
+      "இரண்டு",
+      "முடிவற்ற எண்ணிக்கை"
+    ],
+    "correctIndex": 2,
+    "formula": "வெளிப்புள்ளியிலிருந்து வட்டத்திற்கு இரண்டு தொடுகோடுகள்",
+    "explanation": "வட்டத்திற்கு வெளியே உள்ள ஒரு புள்ளியிலிருந்து இரண்டு தொடுகோடுகள் மட்டுமே வரைய முடியும்."
+  },
+  {
+    "id": "ta-u4-b-15",
+    "unitId": 4,
+    "source": "Bookback",
+    "pdfRef": "தமிழ் வழி Q15",
+    "difficulty": "easy",
+    "question": "வட்டத்தின் தொடுகோடும் அதன் ஆரமும் செங்குத்தாக அமையும் இடம்",
+    "options": [
+      "மையம்",
+      "நாண்",
+      "தொடுபுள்ளி",
+      "முடிவிலி"
+    ],
+    "correctIndex": 2,
+    "formula": "தொடுகோடு $\\perp$ ஆரம் (தொடுபுள்ளியில்)",
+    "explanation": "வட்டத்தின் தொடுகோடும் ஆரமும் தொடுபுள்ளியில் ஒன்றோடொன்று செங்குத்தாக அமையும்."
+  }
+]
